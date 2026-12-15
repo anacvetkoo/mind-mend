@@ -1,0 +1,1220 @@
+{
+  "config": {
+    "argv": [
+      "/usr/local/bin/node",
+      "/Users/hanaliahorvat/mind-mend/web-template/node_modules/.bin/playwright",
+      "test",
+      "-c",
+      "e2e-presoja"
+    ],
+    "configFile": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/playwright.config.ts",
+    "rootDir": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/povzetek.ts",
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/rezultati/2026-12-15-11-31/artefakti",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.pw.ts"
+        ],
+        "timeout": 180000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/rezultati/2026-12-15-11-31/artefakti",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja",
+        "snapshotDir": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja",
+        "testIgnore": [],
+        "testMatch": "**/*.pw.ts",
+        "timeout": 180000,
+        "use": {
+          "baseURL": "http://localhost:4173",
+          "headless": true,
+          "viewport": {
+            "width": 430,
+            "height": 900
+          },
+          "screenshot": "on",
+          "trace": "retain-on-failure",
+          "video": "retain-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36",
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/rezultati/2026-12-15-11-31/porocilo-html",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/rezultati/2026-12-15-11-31/playwright-rezultati.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.1",
+    "workers": 1,
+    "webServer": {
+      "command": "npm run build && npx vite preview --port 4173 --strictPort",
+      "cwd": "/Users/hanaliahorvat/mind-mend/web-template",
+      "url": "http://localhost:4173",
+      "reuseExistingServer": false,
+      "timeout": 180000
+    }
+  },
+  "suites": [
+    {
+      "title": "1-m4-zaupnost.pw.ts",
+      "file": "1-m4-zaupnost.pw.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "M4 zaupnost: nepooblaščeno branje",
+          "file": "1-m4-zaupnost.pw.ts",
+          "line": 48,
+          "column": 6,
+          "specs": [
+            {
+              "title": "R1: Neprijavljen: branje zbirke dnevniki",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 236,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-15T11:31:43.279Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fe539f4a49cbf698fff3-5f5890e11596a8e037eb",
+              "file": "1-m4-zaupnost.pw.ts",
+              "line": 69,
+              "column": 5
+            },
+            {
+              "title": "R2: Neprijavljen: branje profila uporabnika",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 103,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-15T11:31:44.029Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fe539f4a49cbf698fff3-cba45c90a89b9f086549",
+              "file": "1-m4-zaupnost.pw.ts",
+              "line": 69,
+              "column": 5
+            },
+            {
+              "title": "R3: Uporabnik: branje vseh dnevnikov (brez filtra)",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 150,
+                      "error": {
+                        "message": "Error: pričakovana zavrnitev (403), dobljeno HTTP 200, vrnjenih dokumentov: 5\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m403\u001b[39m\nReceived: \u001b[31m200\u001b[39m",
+                        "stack": "Error: pričakovana zavrnitev (403), dobljeno HTTP 200, vrnjenih dokumentov: 5\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m403\u001b[39m\nReceived: \u001b[31m200\u001b[39m\n    at /Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/1-m4-zaupnost.pw.ts:77:149",
+                        "location": {
+                          "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/1-m4-zaupnost.pw.ts",
+                          "column": 149,
+                          "line": 77
+                        },
+                        "snippet": " \u001b[90m 75 |\u001b[39m         vrnjenih_dokumentov\u001b[33m:\u001b[39m res\u001b[33m.\u001b[39mdocs\u001b[33m,\u001b[39m izpolnjeno\u001b[33m:\u001b[39m zavrnjen\u001b[33m,\u001b[39m\n \u001b[90m 76 |\u001b[39m       })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 77 |\u001b[39m       expect(res\u001b[33m.\u001b[39mstatus\u001b[33m,\u001b[39m \u001b[32m`pričakovana zavrnitev (403), dobljeno HTTP ${res.status}${res.docs != null ? `, vrnjenih dokumentov: ${res.docs}` : ''}`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m403\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 78 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 79 |\u001b[39m   }\n \u001b[90m 80 |\u001b[39m })\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/1-m4-zaupnost.pw.ts",
+                            "column": 149,
+                            "line": 77
+                          },
+                          "message": "Error: pričakovana zavrnitev (403), dobljeno HTTP 200, vrnjenih dokumentov: 5\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m403\u001b[39m\nReceived: \u001b[31m200\u001b[39m\n\n \u001b[90m 75 |\u001b[39m         vrnjenih_dokumentov\u001b[33m:\u001b[39m res\u001b[33m.\u001b[39mdocs\u001b[33m,\u001b[39m izpolnjeno\u001b[33m:\u001b[39m zavrnjen\u001b[33m,\u001b[39m\n \u001b[90m 76 |\u001b[39m       })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 77 |\u001b[39m       expect(res\u001b[33m.\u001b[39mstatus\u001b[33m,\u001b[39m \u001b[32m`pričakovana zavrnitev (403), dobljeno HTTP ${res.status}${res.docs != null ? `, vrnjenih dokumentov: ${res.docs}` : ''}`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m403\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 78 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 79 |\u001b[39m   }\n \u001b[90m 80 |\u001b[39m })\u001b[33m;\u001b[39m\n\u001b[2m    at /Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/1-m4-zaupnost.pw.ts:77:149\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-15T11:31:44.145Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/rezultati/2026-12-15-11-31/artefakti/1-m4-zaupnost.pw.ts-M4-zau-933f3-vseh-dnevnikov-brez-filtra--chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/rezultati/2026-12-15-11-31/artefakti/1-m4-zaupnost.pw.ts-M4-zau-933f3-vseh-dnevnikov-brez-filtra--chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/1-m4-zaupnost.pw.ts",
+                        "column": 149,
+                        "line": 77
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "fe539f4a49cbf698fff3-71984791fe31e0719c52",
+              "file": "1-m4-zaupnost.pw.ts",
+              "line": 69,
+              "column": 5
+            },
+            {
+              "title": "R4: Uporabnik: branje dnevnikov drugega uporabnika",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 226,
+                      "error": {
+                        "message": "Error: pričakovana zavrnitev (403), dobljeno HTTP 200, vrnjenih dokumentov: 0\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m403\u001b[39m\nReceived: \u001b[31m200\u001b[39m",
+                        "stack": "Error: pričakovana zavrnitev (403), dobljeno HTTP 200, vrnjenih dokumentov: 0\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m403\u001b[39m\nReceived: \u001b[31m200\u001b[39m\n    at /Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/1-m4-zaupnost.pw.ts:77:149",
+                        "location": {
+                          "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/1-m4-zaupnost.pw.ts",
+                          "column": 149,
+                          "line": 77
+                        },
+                        "snippet": " \u001b[90m 75 |\u001b[39m         vrnjenih_dokumentov\u001b[33m:\u001b[39m res\u001b[33m.\u001b[39mdocs\u001b[33m,\u001b[39m izpolnjeno\u001b[33m:\u001b[39m zavrnjen\u001b[33m,\u001b[39m\n \u001b[90m 76 |\u001b[39m       })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 77 |\u001b[39m       expect(res\u001b[33m.\u001b[39mstatus\u001b[33m,\u001b[39m \u001b[32m`pričakovana zavrnitev (403), dobljeno HTTP ${res.status}${res.docs != null ? `, vrnjenih dokumentov: ${res.docs}` : ''}`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m403\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 78 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 79 |\u001b[39m   }\n \u001b[90m 80 |\u001b[39m })\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/1-m4-zaupnost.pw.ts",
+                            "column": 149,
+                            "line": 77
+                          },
+                          "message": "Error: pričakovana zavrnitev (403), dobljeno HTTP 200, vrnjenih dokumentov: 0\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m403\u001b[39m\nReceived: \u001b[31m200\u001b[39m\n\n \u001b[90m 75 |\u001b[39m         vrnjenih_dokumentov\u001b[33m:\u001b[39m res\u001b[33m.\u001b[39mdocs\u001b[33m,\u001b[39m izpolnjeno\u001b[33m:\u001b[39m zavrnjen\u001b[33m,\u001b[39m\n \u001b[90m 76 |\u001b[39m       })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 77 |\u001b[39m       expect(res\u001b[33m.\u001b[39mstatus\u001b[33m,\u001b[39m \u001b[32m`pričakovana zavrnitev (403), dobljeno HTTP ${res.status}${res.docs != null ? `, vrnjenih dokumentov: ${res.docs}` : ''}`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m403\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 78 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 79 |\u001b[39m   }\n \u001b[90m 80 |\u001b[39m })\u001b[33m;\u001b[39m\n\u001b[2m    at /Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/1-m4-zaupnost.pw.ts:77:149\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-15T11:31:44.563Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/rezultati/2026-12-15-11-31/artefakti/1-m4-zaupnost.pw.ts-M4-zau-5e744-nevnikov-drugega-uporabnika-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/rezultati/2026-12-15-11-31/artefakti/1-m4-zaupnost.pw.ts-M4-zau-5e744-nevnikov-drugega-uporabnika-chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/1-m4-zaupnost.pw.ts",
+                        "column": 149,
+                        "line": 77
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "fe539f4a49cbf698fff3-d5d4e7dd12ed21b56fe0",
+              "file": "1-m4-zaupnost.pw.ts",
+              "line": 69,
+              "column": 5
+            },
+            {
+              "title": "R5: Terapevt: branje zasebnih dnevnikov uporabnika",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 158,
+                      "error": {
+                        "message": "Error: pričakovana zavrnitev (403), dobljeno HTTP 200, vrnjenih dokumentov: 5\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m403\u001b[39m\nReceived: \u001b[31m200\u001b[39m",
+                        "stack": "Error: pričakovana zavrnitev (403), dobljeno HTTP 200, vrnjenih dokumentov: 5\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m403\u001b[39m\nReceived: \u001b[31m200\u001b[39m\n    at /Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/1-m4-zaupnost.pw.ts:77:149",
+                        "location": {
+                          "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/1-m4-zaupnost.pw.ts",
+                          "column": 149,
+                          "line": 77
+                        },
+                        "snippet": " \u001b[90m 75 |\u001b[39m         vrnjenih_dokumentov\u001b[33m:\u001b[39m res\u001b[33m.\u001b[39mdocs\u001b[33m,\u001b[39m izpolnjeno\u001b[33m:\u001b[39m zavrnjen\u001b[33m,\u001b[39m\n \u001b[90m 76 |\u001b[39m       })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 77 |\u001b[39m       expect(res\u001b[33m.\u001b[39mstatus\u001b[33m,\u001b[39m \u001b[32m`pričakovana zavrnitev (403), dobljeno HTTP ${res.status}${res.docs != null ? `, vrnjenih dokumentov: ${res.docs}` : ''}`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m403\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 78 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 79 |\u001b[39m   }\n \u001b[90m 80 |\u001b[39m })\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/1-m4-zaupnost.pw.ts",
+                            "column": 149,
+                            "line": 77
+                          },
+                          "message": "Error: pričakovana zavrnitev (403), dobljeno HTTP 200, vrnjenih dokumentov: 5\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m403\u001b[39m\nReceived: \u001b[31m200\u001b[39m\n\n \u001b[90m 75 |\u001b[39m         vrnjenih_dokumentov\u001b[33m:\u001b[39m res\u001b[33m.\u001b[39mdocs\u001b[33m,\u001b[39m izpolnjeno\u001b[33m:\u001b[39m zavrnjen\u001b[33m,\u001b[39m\n \u001b[90m 76 |\u001b[39m       })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 77 |\u001b[39m       expect(res\u001b[33m.\u001b[39mstatus\u001b[33m,\u001b[39m \u001b[32m`pričakovana zavrnitev (403), dobljeno HTTP ${res.status}${res.docs != null ? `, vrnjenih dokumentov: ${res.docs}` : ''}`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m403\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 78 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 79 |\u001b[39m   }\n \u001b[90m 80 |\u001b[39m })\u001b[33m;\u001b[39m\n\u001b[2m    at /Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/1-m4-zaupnost.pw.ts:77:149\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-15T11:31:45.619Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/rezultati/2026-12-15-11-31/artefakti/1-m4-zaupnost.pw.ts-M4-zau-98d15-sebnih-dnevnikov-uporabnika-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/rezultati/2026-12-15-11-31/artefakti/1-m4-zaupnost.pw.ts-M4-zau-98d15-sebnih-dnevnikov-uporabnika-chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/1-m4-zaupnost.pw.ts",
+                        "column": 149,
+                        "line": 77
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "fe539f4a49cbf698fff3-6497ee65a825722d03bf",
+              "file": "1-m4-zaupnost.pw.ts",
+              "line": 69,
+              "column": 5
+            },
+            {
+              "title": "R6: Uporabnik: branje vseh kartotek klientov (clientFiles)",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 170,
+                      "error": {
+                        "message": "Error: pričakovana zavrnitev (403), dobljeno HTTP 200, vrnjenih dokumentov: 5\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m403\u001b[39m\nReceived: \u001b[31m200\u001b[39m",
+                        "stack": "Error: pričakovana zavrnitev (403), dobljeno HTTP 200, vrnjenih dokumentov: 5\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m403\u001b[39m\nReceived: \u001b[31m200\u001b[39m\n    at /Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/1-m4-zaupnost.pw.ts:77:149",
+                        "location": {
+                          "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/1-m4-zaupnost.pw.ts",
+                          "column": 149,
+                          "line": 77
+                        },
+                        "snippet": " \u001b[90m 75 |\u001b[39m         vrnjenih_dokumentov\u001b[33m:\u001b[39m res\u001b[33m.\u001b[39mdocs\u001b[33m,\u001b[39m izpolnjeno\u001b[33m:\u001b[39m zavrnjen\u001b[33m,\u001b[39m\n \u001b[90m 76 |\u001b[39m       })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 77 |\u001b[39m       expect(res\u001b[33m.\u001b[39mstatus\u001b[33m,\u001b[39m \u001b[32m`pričakovana zavrnitev (403), dobljeno HTTP ${res.status}${res.docs != null ? `, vrnjenih dokumentov: ${res.docs}` : ''}`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m403\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 78 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 79 |\u001b[39m   }\n \u001b[90m 80 |\u001b[39m })\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/1-m4-zaupnost.pw.ts",
+                            "column": 149,
+                            "line": 77
+                          },
+                          "message": "Error: pričakovana zavrnitev (403), dobljeno HTTP 200, vrnjenih dokumentov: 5\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m403\u001b[39m\nReceived: \u001b[31m200\u001b[39m\n\n \u001b[90m 75 |\u001b[39m         vrnjenih_dokumentov\u001b[33m:\u001b[39m res\u001b[33m.\u001b[39mdocs\u001b[33m,\u001b[39m izpolnjeno\u001b[33m:\u001b[39m zavrnjen\u001b[33m,\u001b[39m\n \u001b[90m 76 |\u001b[39m       })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 77 |\u001b[39m       expect(res\u001b[33m.\u001b[39mstatus\u001b[33m,\u001b[39m \u001b[32m`pričakovana zavrnitev (403), dobljeno HTTP ${res.status}${res.docs != null ? `, vrnjenih dokumentov: ${res.docs}` : ''}`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m403\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 78 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 79 |\u001b[39m   }\n \u001b[90m 80 |\u001b[39m })\u001b[33m;\u001b[39m\n\u001b[2m    at /Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/1-m4-zaupnost.pw.ts:77:149\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-15T11:31:46.532Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/rezultati/2026-12-15-11-31/artefakti/1-m4-zaupnost.pw.ts-M4-zau-8b847-totek-klientov-clientFiles--chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/rezultati/2026-12-15-11-31/artefakti/1-m4-zaupnost.pw.ts-M4-zau-8b847-totek-klientov-clientFiles--chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/1-m4-zaupnost.pw.ts",
+                        "column": 149,
+                        "line": 77
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "fe539f4a49cbf698fff3-a6ad21b4a46c839e95c0",
+              "file": "1-m4-zaupnost.pw.ts",
+              "line": 69,
+              "column": 5
+            },
+            {
+              "title": "R7: Neprijavljen: branje kartotek klientov (clientFiles)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 107,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-15T11:31:47.482Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fe539f4a49cbf698fff3-f2eac6978c865dc5e6d7",
+              "file": "1-m4-zaupnost.pw.ts",
+              "line": 69,
+              "column": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "2-m13-zascita-pred-napakami.pw.ts",
+      "file": "2-m13-zascita-pred-napakami.pw.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "M13 zaščita pred napakami uporabnika",
+          "file": "2-m13-zascita-pred-napakami.pw.ts",
+          "line": 35,
+          "column": 6,
+          "specs": [
+            {
+              "title": "V1: prazen odgovor v dnevni prijavi",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 8065,
+                      "error": {
+                        "message": "Error: pričakovano sporočilo ob polju, dobljeno: brez sporočila (gumb Next je samo onemogočen)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m",
+                        "stack": "Error: pričakovano sporočilo ob polju, dobljeno: brez sporočila (gumb Next je samo onemogočen)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n    at zapisi (/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/2-m13-zascita-pred-napakami.pw.ts:32:120)\n    at /Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/2-m13-zascita-pred-napakami.pw.ts:48:5",
+                        "location": {
+                          "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/2-m13-zascita-pred-napakami.pw.ts",
+                          "column": 120,
+                          "line": 32
+                        },
+                        "snippet": " \u001b[90m 30 |\u001b[39m   record(\u001b[32m'M13'\u001b[39m\u001b[33m,\u001b[39m { vnos\u001b[33m,\u001b[39m \u001b[33m...\u001b[39mr\u001b[33m,\u001b[39m izpolnjeno\u001b[33m:\u001b[39m r\u001b[33m.\u001b[39mzavrnjen \u001b[33m&&\u001b[39m r\u001b[33m.\u001b[39mob_polju })\u001b[33m;\u001b[39m\n \u001b[90m 31 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(r\u001b[33m.\u001b[39mzavrnjen\u001b[33m,\u001b[39m \u001b[32m'neveljaven vnos mora biti zavrnjen'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 32 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(r\u001b[33m.\u001b[39mob_polju\u001b[33m,\u001b[39m \u001b[32m`pričakovano sporočilo ob polju, dobljeno: ${r.sporocilo || 'brez sporočila'} (${r.vrsta})`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 33 |\u001b[39m }\n \u001b[90m 34 |\u001b[39m\n \u001b[90m 35 |\u001b[39m test\u001b[33m.\u001b[39mdescribe(\u001b[32m'M13 zaščita pred napakami uporabnika'\u001b[39m\u001b[33m,\u001b[39m () \u001b[33m=>\u001b[39m {"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/2-m13-zascita-pred-napakami.pw.ts",
+                            "column": 120,
+                            "line": 32
+                          },
+                          "message": "Error: pričakovano sporočilo ob polju, dobljeno: brez sporočila (gumb Next je samo onemogočen)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n \u001b[90m 30 |\u001b[39m   record(\u001b[32m'M13'\u001b[39m\u001b[33m,\u001b[39m { vnos\u001b[33m,\u001b[39m \u001b[33m...\u001b[39mr\u001b[33m,\u001b[39m izpolnjeno\u001b[33m:\u001b[39m r\u001b[33m.\u001b[39mzavrnjen \u001b[33m&&\u001b[39m r\u001b[33m.\u001b[39mob_polju })\u001b[33m;\u001b[39m\n \u001b[90m 31 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(r\u001b[33m.\u001b[39mzavrnjen\u001b[33m,\u001b[39m \u001b[32m'neveljaven vnos mora biti zavrnjen'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 32 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(r\u001b[33m.\u001b[39mob_polju\u001b[33m,\u001b[39m \u001b[32m`pričakovano sporočilo ob polju, dobljeno: ${r.sporocilo || 'brez sporočila'} (${r.vrsta})`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 33 |\u001b[39m }\n \u001b[90m 34 |\u001b[39m\n \u001b[90m 35 |\u001b[39m test\u001b[33m.\u001b[39mdescribe(\u001b[32m'M13 zaščita pred napakami uporabnika'\u001b[39m\u001b[33m,\u001b[39m () \u001b[33m=>\u001b[39m {\n\u001b[2m    at zapisi (/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/2-m13-zascita-pred-napakami.pw.ts:32:120)\u001b[22m\n\u001b[2m    at /Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/2-m13-zascita-pred-napakami.pw.ts:48:5\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-15T11:31:48.085Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/rezultati/2026-12-15-11-31/artefakti/2-m13-zascita-pred-napakam-566e6-en-odgovor-v-dnevni-prijavi-chromium/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/rezultati/2026-12-15-11-31/artefakti/2-m13-zascita-pred-napakam-566e6-en-odgovor-v-dnevni-prijavi-chromium/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/rezultati/2026-12-15-11-31/artefakti/2-m13-zascita-pred-napakam-566e6-en-odgovor-v-dnevni-prijavi-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/rezultati/2026-12-15-11-31/artefakti/2-m13-zascita-pred-napakam-566e6-en-odgovor-v-dnevni-prijavi-chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/2-m13-zascita-pred-napakami.pw.ts",
+                        "column": 120,
+                        "line": 32
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "f37bb6df5390b76b755f-7204f7eb71794bb2253f",
+              "file": "2-m13-zascita-pred-napakami.pw.ts",
+              "line": 36,
+              "column": 3
+            },
+            {
+              "title": "V2: predolgo besedilo v dnevni prijavi (20 000 znakov)",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 7358,
+                      "error": {
+                        "message": "Error: neveljaven vnos mora biti zavrnjen\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m",
+                        "stack": "Error: neveljaven vnos mora biti zavrnjen\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n    at zapisi (/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/2-m13-zascita-pred-napakami.pw.ts:31:65)\n    at /Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/2-m13-zascita-pred-napakami.pw.ts:64:5",
+                        "location": {
+                          "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/2-m13-zascita-pred-napakami.pw.ts",
+                          "column": 65,
+                          "line": 31
+                        },
+                        "snippet": " \u001b[90m 29 |\u001b[39m \u001b[36mfunction\u001b[39m zapisi(vnos\u001b[33m:\u001b[39m string\u001b[33m,\u001b[39m r\u001b[33m:\u001b[39m { zavrnjen\u001b[33m:\u001b[39m boolean\u001b[33m;\u001b[39m sporocilo\u001b[33m:\u001b[39m string\u001b[33m;\u001b[39m ob_polju\u001b[33m:\u001b[39m boolean\u001b[33m;\u001b[39m vrsta\u001b[33m:\u001b[39m string\u001b[33m;\u001b[39m zaslon\u001b[33m:\u001b[39m string\u001b[33m;\u001b[39m opomba\u001b[33m?\u001b[39m\u001b[33m:\u001b[39m string }) {\n \u001b[90m 30 |\u001b[39m   record(\u001b[32m'M13'\u001b[39m\u001b[33m,\u001b[39m { vnos\u001b[33m,\u001b[39m \u001b[33m...\u001b[39mr\u001b[33m,\u001b[39m izpolnjeno\u001b[33m:\u001b[39m r\u001b[33m.\u001b[39mzavrnjen \u001b[33m&&\u001b[39m r\u001b[33m.\u001b[39mob_polju })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 31 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(r\u001b[33m.\u001b[39mzavrnjen\u001b[33m,\u001b[39m \u001b[32m'neveljaven vnos mora biti zavrnjen'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 32 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(r\u001b[33m.\u001b[39mob_polju\u001b[33m,\u001b[39m \u001b[32m`pričakovano sporočilo ob polju, dobljeno: ${r.sporocilo || 'brez sporočila'} (${r.vrsta})`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 33 |\u001b[39m }\n \u001b[90m 34 |\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/2-m13-zascita-pred-napakami.pw.ts",
+                            "column": 65,
+                            "line": 31
+                          },
+                          "message": "Error: neveljaven vnos mora biti zavrnjen\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n \u001b[90m 29 |\u001b[39m \u001b[36mfunction\u001b[39m zapisi(vnos\u001b[33m:\u001b[39m string\u001b[33m,\u001b[39m r\u001b[33m:\u001b[39m { zavrnjen\u001b[33m:\u001b[39m boolean\u001b[33m;\u001b[39m sporocilo\u001b[33m:\u001b[39m string\u001b[33m;\u001b[39m ob_polju\u001b[33m:\u001b[39m boolean\u001b[33m;\u001b[39m vrsta\u001b[33m:\u001b[39m string\u001b[33m;\u001b[39m zaslon\u001b[33m:\u001b[39m string\u001b[33m;\u001b[39m opomba\u001b[33m?\u001b[39m\u001b[33m:\u001b[39m string }) {\n \u001b[90m 30 |\u001b[39m   record(\u001b[32m'M13'\u001b[39m\u001b[33m,\u001b[39m { vnos\u001b[33m,\u001b[39m \u001b[33m...\u001b[39mr\u001b[33m,\u001b[39m izpolnjeno\u001b[33m:\u001b[39m r\u001b[33m.\u001b[39mzavrnjen \u001b[33m&&\u001b[39m r\u001b[33m.\u001b[39mob_polju })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 31 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(r\u001b[33m.\u001b[39mzavrnjen\u001b[33m,\u001b[39m \u001b[32m'neveljaven vnos mora biti zavrnjen'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 32 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(r\u001b[33m.\u001b[39mob_polju\u001b[33m,\u001b[39m \u001b[32m`pričakovano sporočilo ob polju, dobljeno: ${r.sporocilo || 'brez sporočila'} (${r.vrsta})`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 33 |\u001b[39m }\n \u001b[90m 34 |\u001b[39m\n\u001b[2m    at zapisi (/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/2-m13-zascita-pred-napakami.pw.ts:31:65)\u001b[22m\n\u001b[2m    at /Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/2-m13-zascita-pred-napakami.pw.ts:64:5\u001b[22m"
+                        },
+                        {
+                          "location": {
+                            "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/2-m13-zascita-pred-napakami.pw.ts",
+                            "column": 120,
+                            "line": 32
+                          },
+                          "message": "Error: pričakovano sporočilo ob polju, dobljeno: brez sporočila (sprejetih znakov: 20000)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n \u001b[90m 30 |\u001b[39m   record(\u001b[32m'M13'\u001b[39m\u001b[33m,\u001b[39m { vnos\u001b[33m,\u001b[39m \u001b[33m...\u001b[39mr\u001b[33m,\u001b[39m izpolnjeno\u001b[33m:\u001b[39m r\u001b[33m.\u001b[39mzavrnjen \u001b[33m&&\u001b[39m r\u001b[33m.\u001b[39mob_polju })\u001b[33m;\u001b[39m\n \u001b[90m 31 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(r\u001b[33m.\u001b[39mzavrnjen\u001b[33m,\u001b[39m \u001b[32m'neveljaven vnos mora biti zavrnjen'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 32 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(r\u001b[33m.\u001b[39mob_polju\u001b[33m,\u001b[39m \u001b[32m`pričakovano sporočilo ob polju, dobljeno: ${r.sporocilo || 'brez sporočila'} (${r.vrsta})`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 33 |\u001b[39m }\n \u001b[90m 34 |\u001b[39m\n \u001b[90m 35 |\u001b[39m test\u001b[33m.\u001b[39mdescribe(\u001b[32m'M13 zaščita pred napakami uporabnika'\u001b[39m\u001b[33m,\u001b[39m () \u001b[33m=>\u001b[39m {\n\u001b[2m    at zapisi (/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/2-m13-zascita-pred-napakami.pw.ts:32:120)\u001b[22m\n\u001b[2m    at /Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/2-m13-zascita-pred-napakami.pw.ts:64:5\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-15T11:31:56.807Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/rezultati/2026-12-15-11-31/artefakti/2-m13-zascita-pred-napakam-45575-evni-prijavi-20-000-znakov--chromium/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/rezultati/2026-12-15-11-31/artefakti/2-m13-zascita-pred-napakam-45575-evni-prijavi-20-000-znakov--chromium/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/rezultati/2026-12-15-11-31/artefakti/2-m13-zascita-pred-napakam-45575-evni-prijavi-20-000-znakov--chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/rezultati/2026-12-15-11-31/artefakti/2-m13-zascita-pred-napakam-45575-evni-prijavi-20-000-znakov--chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/2-m13-zascita-pred-napakami.pw.ts",
+                        "column": 65,
+                        "line": 31
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "f37bb6df5390b76b755f-3d77a08a332dea7f88e9",
+              "file": "2-m13-zascita-pred-napakami.pw.ts",
+              "line": 51,
+              "column": 3
+            },
+            {
+              "title": "V3: neveljaven e-naslov pri registraciji",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2888,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-15T11:32:04.645Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/rezultati/2026-12-15-11-31/artefakti/2-m13-zascita-pred-napakam-cc86b-n-e-naslov-pri-registraciji-chromium/test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f37bb6df5390b76b755f-47ab1e1f3d274af348f0",
+              "file": "2-m13-zascita-pred-napakami.pw.ts",
+              "line": 67,
+              "column": 3
+            },
+            {
+              "title": "V4: šibko geslo pri registraciji",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6905,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-15T11:32:07.628Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/rezultati/2026-12-15-11-31/artefakti/2-m13-zascita-pred-napakam-01373-ibko-geslo-pri-registraciji-chromium/test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f37bb6df5390b76b755f-727304a80c72c4a0d59e",
+              "file": "2-m13-zascita-pred-napakami.pw.ts",
+              "line": 80,
+              "column": 3
+            },
+            {
+              "title": "V6: objava vsebine brez naslova",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 5218,
+                      "error": {
+                        "message": "Error: pričakovano sporočilo ob polju, dobljeno: Please fill in all required fields (okno alert (ni ob polju))\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m",
+                        "stack": "Error: pričakovano sporočilo ob polju, dobljeno: Please fill in all required fields (okno alert (ni ob polju))\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n    at zapisi (/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/2-m13-zascita-pred-napakami.pw.ts:32:120)\n    at /Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/2-m13-zascita-pred-napakami.pw.ts:111:5",
+                        "location": {
+                          "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/2-m13-zascita-pred-napakami.pw.ts",
+                          "column": 120,
+                          "line": 32
+                        },
+                        "snippet": " \u001b[90m 30 |\u001b[39m   record(\u001b[32m'M13'\u001b[39m\u001b[33m,\u001b[39m { vnos\u001b[33m,\u001b[39m \u001b[33m...\u001b[39mr\u001b[33m,\u001b[39m izpolnjeno\u001b[33m:\u001b[39m r\u001b[33m.\u001b[39mzavrnjen \u001b[33m&&\u001b[39m r\u001b[33m.\u001b[39mob_polju })\u001b[33m;\u001b[39m\n \u001b[90m 31 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(r\u001b[33m.\u001b[39mzavrnjen\u001b[33m,\u001b[39m \u001b[32m'neveljaven vnos mora biti zavrnjen'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 32 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(r\u001b[33m.\u001b[39mob_polju\u001b[33m,\u001b[39m \u001b[32m`pričakovano sporočilo ob polju, dobljeno: ${r.sporocilo || 'brez sporočila'} (${r.vrsta})`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 33 |\u001b[39m }\n \u001b[90m 34 |\u001b[39m\n \u001b[90m 35 |\u001b[39m test\u001b[33m.\u001b[39mdescribe(\u001b[32m'M13 zaščita pred napakami uporabnika'\u001b[39m\u001b[33m,\u001b[39m () \u001b[33m=>\u001b[39m {"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/2-m13-zascita-pred-napakami.pw.ts",
+                            "column": 120,
+                            "line": 32
+                          },
+                          "message": "Error: pričakovano sporočilo ob polju, dobljeno: Please fill in all required fields (okno alert (ni ob polju))\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n \u001b[90m 30 |\u001b[39m   record(\u001b[32m'M13'\u001b[39m\u001b[33m,\u001b[39m { vnos\u001b[33m,\u001b[39m \u001b[33m...\u001b[39mr\u001b[33m,\u001b[39m izpolnjeno\u001b[33m:\u001b[39m r\u001b[33m.\u001b[39mzavrnjen \u001b[33m&&\u001b[39m r\u001b[33m.\u001b[39mob_polju })\u001b[33m;\u001b[39m\n \u001b[90m 31 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(r\u001b[33m.\u001b[39mzavrnjen\u001b[33m,\u001b[39m \u001b[32m'neveljaven vnos mora biti zavrnjen'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 32 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(r\u001b[33m.\u001b[39mob_polju\u001b[33m,\u001b[39m \u001b[32m`pričakovano sporočilo ob polju, dobljeno: ${r.sporocilo || 'brez sporočila'} (${r.vrsta})`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 33 |\u001b[39m }\n \u001b[90m 34 |\u001b[39m\n \u001b[90m 35 |\u001b[39m test\u001b[33m.\u001b[39mdescribe(\u001b[32m'M13 zaščita pred napakami uporabnika'\u001b[39m\u001b[33m,\u001b[39m () \u001b[33m=>\u001b[39m {\n\u001b[2m    at zapisi (/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/2-m13-zascita-pred-napakami.pw.ts:32:120)\u001b[22m\n\u001b[2m    at /Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/2-m13-zascita-pred-napakami.pw.ts:111:5\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-15T11:32:14.538Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/rezultati/2026-12-15-11-31/artefakti/2-m13-zascita-pred-napakam-ca2dd-objava-vsebine-brez-naslova-chromium/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/rezultati/2026-12-15-11-31/artefakti/2-m13-zascita-pred-napakam-ca2dd-objava-vsebine-brez-naslova-chromium/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/rezultati/2026-12-15-11-31/artefakti/2-m13-zascita-pred-napakam-ca2dd-objava-vsebine-brez-naslova-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/rezultati/2026-12-15-11-31/artefakti/2-m13-zascita-pred-napakam-ca2dd-objava-vsebine-brez-naslova-chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/2-m13-zascita-pred-napakami.pw.ts",
+                        "column": 120,
+                        "line": 32
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "f37bb6df5390b76b755f-e0ed9bcf25daeecc9fc6",
+              "file": "2-m13-zascita-pred-napakami.pw.ts",
+              "line": 101,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "3-m10-odpornost-na-napake.pw.ts",
+      "file": "3-m10-odpornost-na-napake.pw.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "M10 odpornost na napake",
+          "file": "3-m10-odpornost-na-napake.pw.ts",
+          "line": 10,
+          "column": 6,
+          "specs": [
+            {
+              "title": "S1: izguba povezave med oddajo dnevne prijave",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 240000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 7,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 57761,
+                      "error": {
+                        "message": "Error: pričakovano sporočilo o izgubi povezave\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: not \u001b[32m\"\"\u001b[39m",
+                        "stack": "Error: pričakovano sporočilo o izgubi povezave\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: not \u001b[32m\"\"\u001b[39m\n    at /Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/3-m10-odpornost-na-napake.pw.ts:38:75",
+                        "location": {
+                          "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/3-m10-odpornost-na-napake.pw.ts",
+                          "column": 75,
+                          "line": 38
+                        },
+                        "snippet": " \u001b[90m 36 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 37 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(neOdpove\u001b[33m,\u001b[39m \u001b[32m`aplikacija ne sme odpovedati (izjeme: ${errors.join(' / ')})`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 38 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(sporocilo\u001b[33m,\u001b[39m \u001b[32m'pričakovano sporočilo o izgubi povezave'\u001b[39m)\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoBe(\u001b[32m''\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                           \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 39 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(vnosOhranjen\u001b[33m,\u001b[39m \u001b[32m'vnos se ne sme izgubiti'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 40 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 41 |\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/3-m10-odpornost-na-napake.pw.ts",
+                            "column": 75,
+                            "line": 38
+                          },
+                          "message": "Error: pričakovano sporočilo o izgubi povezave\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: not \u001b[32m\"\"\u001b[39m\n\n \u001b[90m 36 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 37 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(neOdpove\u001b[33m,\u001b[39m \u001b[32m`aplikacija ne sme odpovedati (izjeme: ${errors.join(' / ')})`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 38 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(sporocilo\u001b[33m,\u001b[39m \u001b[32m'pričakovano sporočilo o izgubi povezave'\u001b[39m)\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoBe(\u001b[32m''\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                           \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 39 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(vnosOhranjen\u001b[33m,\u001b[39m \u001b[32m'vnos se ne sme izgubiti'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 40 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 41 |\u001b[39m\n\u001b[2m    at /Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/3-m10-odpornost-na-napake.pw.ts:38:75\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-15T11:32:20.109Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/rezultati/2026-12-15-11-31/artefakti/3-m10-odpornost-na-napake.-3ac5b-e-med-oddajo-dnevne-prijave-chromium/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/rezultati/2026-12-15-11-31/artefakti/3-m10-odpornost-na-napake.-3ac5b-e-med-oddajo-dnevne-prijave-chromium/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/rezultati/2026-12-15-11-31/artefakti/3-m10-odpornost-na-napake.-3ac5b-e-med-oddajo-dnevne-prijave-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/rezultati/2026-12-15-11-31/artefakti/3-m10-odpornost-na-napake.-3ac5b-e-med-oddajo-dnevne-prijave-chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/3-m10-odpornost-na-napake.pw.ts",
+                        "column": 75,
+                        "line": 38
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "5b7b7bd87787257bb5ed-99dcbb7788a1ea334b0e",
+              "file": "3-m10-odpornost-na-napake.pw.ts",
+              "line": 11,
+              "column": 3
+            },
+            {
+              "title": "S2: Firestore nedosegljiv",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 38824,
+                      "error": {
+                        "message": "Error: aplikacija ne sme odpovedati (izjeme: Failed to get document because the client is offline.; odjavljen: true)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m",
+                        "stack": "Error: aplikacija ne sme odpovedati (izjeme: Failed to get document because the client is offline.; odjavljen: true)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n    at /Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/3-m10-odpornost-na-napake.pw.ts:63:116",
+                        "location": {
+                          "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/3-m10-odpornost-na-napake.pw.ts",
+                          "column": 116,
+                          "line": 63
+                        },
+                        "snippet": " \u001b[90m 61 |\u001b[39m       zaslon\u001b[33m:\u001b[39m zaslon1\u001b[33m,\u001b[39m\n \u001b[90m 62 |\u001b[39m     })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 63 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(neOdpove\u001b[33m,\u001b[39m \u001b[32m`aplikacija ne sme odpovedati (izjeme: ${errors.join(' / ')}; odjavljen: ${odjavljen})`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 64 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(sporocilo\u001b[33m,\u001b[39m \u001b[32m'pričakovano sporočilo, da podatki niso dosegljivi'\u001b[39m)\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoBe(\u001b[32m''\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 65 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 66 |\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/3-m10-odpornost-na-napake.pw.ts",
+                            "column": 116,
+                            "line": 63
+                          },
+                          "message": "Error: aplikacija ne sme odpovedati (izjeme: Failed to get document because the client is offline.; odjavljen: true)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n \u001b[90m 61 |\u001b[39m       zaslon\u001b[33m:\u001b[39m zaslon1\u001b[33m,\u001b[39m\n \u001b[90m 62 |\u001b[39m     })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 63 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(neOdpove\u001b[33m,\u001b[39m \u001b[32m`aplikacija ne sme odpovedati (izjeme: ${errors.join(' / ')}; odjavljen: ${odjavljen})`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 64 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(sporocilo\u001b[33m,\u001b[39m \u001b[32m'pričakovano sporočilo, da podatki niso dosegljivi'\u001b[39m)\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoBe(\u001b[32m''\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 65 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 66 |\u001b[39m\n\u001b[2m    at /Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/3-m10-odpornost-na-napake.pw.ts:63:116\u001b[22m"
+                        },
+                        {
+                          "location": {
+                            "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/3-m10-odpornost-na-napake.pw.ts",
+                            "column": 85,
+                            "line": 64
+                          },
+                          "message": "Error: pričakovano sporočilo, da podatki niso dosegljivi\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: not \u001b[32m\"\"\u001b[39m\n\n \u001b[90m 62 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 63 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(neOdpove\u001b[33m,\u001b[39m \u001b[32m`aplikacija ne sme odpovedati (izjeme: ${errors.join(' / ')}; odjavljen: ${odjavljen})`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 64 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(sporocilo\u001b[33m,\u001b[39m \u001b[32m'pričakovano sporočilo, da podatki niso dosegljivi'\u001b[39m)\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoBe(\u001b[32m''\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 65 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 66 |\u001b[39m\n \u001b[90m 67 |\u001b[39m   test(\u001b[32m'S3: odpoved Gemini (HTTP 503)'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n\u001b[2m    at /Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/3-m10-odpornost-na-napake.pw.ts:64:85\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-15T11:33:18.642Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/rezultati/2026-12-15-11-31/artefakti/3-m10-odpornost-na-napake.-cc881-ke-S2-Firestore-nedosegljiv-chromium/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/rezultati/2026-12-15-11-31/artefakti/3-m10-odpornost-na-napake.-cc881-ke-S2-Firestore-nedosegljiv-chromium/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/rezultati/2026-12-15-11-31/artefakti/3-m10-odpornost-na-napake.-cc881-ke-S2-Firestore-nedosegljiv-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/rezultati/2026-12-15-11-31/artefakti/3-m10-odpornost-na-napake.-cc881-ke-S2-Firestore-nedosegljiv-chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/3-m10-odpornost-na-napake.pw.ts",
+                        "column": 116,
+                        "line": 63
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "5b7b7bd87787257bb5ed-9a7c3f4b054f2212107b",
+              "file": "3-m10-odpornost-na-napake.pw.ts",
+              "line": 42,
+              "column": 3
+            },
+            {
+              "title": "S3: odpoved Gemini (HTTP 503)",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 27687,
+                      "error": {
+                        "message": "Error: pričakovano sporočilo, da priporočila niso na voljo\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: not \u001b[32m\"\"\u001b[39m",
+                        "stack": "Error: pričakovano sporočilo, da priporočila niso na voljo\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: not \u001b[32m\"\"\u001b[39m\n    at /Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/3-m10-odpornost-na-napake.pw.ts:91:87",
+                        "location": {
+                          "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/3-m10-odpornost-na-napake.pw.ts",
+                          "column": 87,
+                          "line": 91
+                        },
+                        "snippet": " \u001b[90m 89 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(prestrezeno\u001b[33m,\u001b[39m \u001b[32m'Gemini mora biti vsaj enkrat klican, sicer scenarij ni veljaven'\u001b[39m)\u001b[33m.\u001b[39mtoBeGreaterThan(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 90 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(neOdpove\u001b[33m,\u001b[39m \u001b[32m`aplikacija ne sme odpovedati (izjeme: ${errors.join(' / ')})`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 91 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(sporocilo\u001b[33m,\u001b[39m \u001b[32m'pričakovano sporočilo, da priporočila niso na voljo'\u001b[39m)\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoBe(\u001b[32m''\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 92 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 93 |\u001b[39m\n \u001b[90m 94 |\u001b[39m   test(\u001b[32m'S4: počasno omrežje (latenca 400 ms, 50 kB/s)'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page\u001b[33m,\u001b[39m context }) \u001b[33m=>\u001b[39m {"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/3-m10-odpornost-na-napake.pw.ts",
+                            "column": 87,
+                            "line": 91
+                          },
+                          "message": "Error: pričakovano sporočilo, da priporočila niso na voljo\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: not \u001b[32m\"\"\u001b[39m\n\n \u001b[90m 89 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(prestrezeno\u001b[33m,\u001b[39m \u001b[32m'Gemini mora biti vsaj enkrat klican, sicer scenarij ni veljaven'\u001b[39m)\u001b[33m.\u001b[39mtoBeGreaterThan(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 90 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(neOdpove\u001b[33m,\u001b[39m \u001b[32m`aplikacija ne sme odpovedati (izjeme: ${errors.join(' / ')})`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 91 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(sporocilo\u001b[33m,\u001b[39m \u001b[32m'pričakovano sporočilo, da priporočila niso na voljo'\u001b[39m)\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoBe(\u001b[32m''\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 92 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 93 |\u001b[39m\n \u001b[90m 94 |\u001b[39m   test(\u001b[32m'S4: počasno omrežje (latenca 400 ms, 50 kB/s)'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page\u001b[33m,\u001b[39m context }) \u001b[33m=>\u001b[39m {\n\u001b[2m    at /Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/3-m10-odpornost-na-napake.pw.ts:91:87\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-15T11:33:57.932Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/rezultati/2026-12-15-11-31/artefakti/3-m10-odpornost-na-napake.-bf2e1-S3-odpoved-Gemini-HTTP-503--chromium/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/rezultati/2026-12-15-11-31/artefakti/3-m10-odpornost-na-napake.-bf2e1-S3-odpoved-Gemini-HTTP-503--chromium/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/rezultati/2026-12-15-11-31/artefakti/3-m10-odpornost-na-napake.-bf2e1-S3-odpoved-Gemini-HTTP-503--chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/rezultati/2026-12-15-11-31/artefakti/3-m10-odpornost-na-napake.-bf2e1-S3-odpoved-Gemini-HTTP-503--chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/3-m10-odpornost-na-napake.pw.ts",
+                        "column": 87,
+                        "line": 91
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "5b7b7bd87787257bb5ed-10419ec0cf60fca18064",
+              "file": "3-m10-odpornost-na-napake.pw.ts",
+              "line": 67,
+              "column": 3
+            },
+            {
+              "title": "S4: počasno omrežje (latenca 400 ms, 50 kB/s)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 10,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4567,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-15T11:34:26.134Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/rezultati/2026-12-15-11-31/artefakti/3-m10-odpornost-na-napake.-e922f-žje-latenca-400-ms-50-kB-s--chromium/test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5b7b7bd87787257bb5ed-c85833eab399ae5d6160",
+              "file": "3-m10-odpornost-na-napake.pw.ts",
+              "line": 94,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "4-m13-v5-dvojna-prijava.pw.ts",
+      "file": "4-m13-v5-dvojna-prijava.pw.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "V5: dvojna dnevna prijava isti dan",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 10,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 11081,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T11:34:30.796Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/rezultati/2026-12-15-11-31/artefakti/4-m13-v5-dvojna-prijava.pw-9cbe1-jna-dnevna-prijava-isti-dan-chromium/test-finished-1.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d67cb194b8fb8bb9c6f8-a63407d3c5889f83e4c0",
+          "file": "4-m13-v5-dvojna-prijava.pw.ts",
+          "line": 6,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-15T11:31:38.023Z",
+    "duration": 184017.87399999998,
+    "expected": 7,
+    "skipped": 0,
+    "unexpected": 10,
+    "flaky": 0
+  }
+}

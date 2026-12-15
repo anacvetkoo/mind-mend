@@ -1,18 +1,24 @@
-<testsuites id="" name="" tests="17" failures="0" skipped="3" errors="0" time="68.40651799999999">
-<testsuite name="00-prijava-brez-zaledja.spec.ts" timestamp="2026-11-17T17:40:52.732Z" hostname="chromium" tests="5" failures="0" skipped="0" time="5.875" errors="0">
-<testcase name="TC-00 Prijavni zaslon (brez zaledja) › prikaže obrazec za prijavo" classname="00-prijava-brez-zaledja.spec.ts" time="1.577">
+<testsuites id="" name="" tests="17" failures="1" skipped="3" errors="1" time="159.054898">
+<testsuite name="00-prijava-brez-zaledja.spec.ts" timestamp="2026-12-15T11:34:44.164Z" hostname="chromium" tests="5" failures="0" skipped="0" time="5.709" errors="0">
+<testcase name="TC-00 Prijavni zaslon (brez zaledja) › prikaže obrazec za prijavo" classname="00-prijava-brez-zaledja.spec.ts" time="1.359">
 </testcase>
-<testcase name="TC-00 Prijavni zaslon (brez zaledja) › geslo je privzeto skrito in ga je mogoče pokazati" classname="00-prijava-brez-zaledja.spec.ts" time="0.877">
+<testcase name="TC-00 Prijavni zaslon (brez zaledja) › geslo je privzeto skrito in ga je mogoče pokazati" classname="00-prijava-brez-zaledja.spec.ts" time="0.798">
 </testcase>
-<testcase name="TC-00 Prijavni zaslon (brez zaledja) › prazen obrazec se ne odda (obvezni polji)" classname="00-prijava-brez-zaledja.spec.ts" time="0.87">
+<testcase name="TC-00 Prijavni zaslon (brez zaledja) › prazen obrazec se ne odda (obvezni polji)" classname="00-prijava-brez-zaledja.spec.ts" time="1.131">
 </testcase>
 <testcase name="TC-00 Prijavni zaslon (brez zaledja) › pozabljeno geslo: prazno polje pokaže napako" classname="00-prijava-brez-zaledja.spec.ts" time="1.688">
 </testcase>
-<testcase name="TC-00 Prijavni zaslon (brez zaledja) › povezava Sign up odpre izbiro vloge" classname="00-prijava-brez-zaledja.spec.ts" time="0.863">
+<testcase name="TC-00 Prijavni zaslon (brez zaledja) › povezava Sign up odpre izbiro vloge" classname="00-prijava-brez-zaledja.spec.ts" time="0.733">
 </testcase>
 </testsuite>
-<testsuite name="ts01-dnevna-prijava.spec.ts" timestamp="2026-11-17T17:40:52.732Z" hostname="chromium" tests="4" failures="0" skipped="3" time="24.64" errors="0">
-<testcase name="TS-01 Dnevna prijava › TS-01-A: uspešna oddaja vseh 10 vprašanj" classname="ts01-dnevna-prijava.spec.ts" time="17.032">
+<testsuite name="ts01-dnevna-prijava.spec.ts" timestamp="2026-12-15T11:34:44.164Z" hostname="chromium" tests="4" failures="1" skipped="3" time="25.216" errors="0">
+<testcase name="TS-01 Dnevna prijava › TS-01-A: uspešna oddaja vseh 10 vprašanj" classname="ts01-dnevna-prijava.spec.ts">
+<properties>
+<property name="skip" value="Dnevna prijava je danes že oddana (kartica ni prikazana)">
+</property>
+</properties>
+<skipped>
+</skipped>
 </testcase>
 <testcase name="TS-01 Dnevna prijava › TS-01-B: Next je onemogočen, dokler ni odgovora" classname="ts01-dnevna-prijava.spec.ts">
 <properties>
@@ -22,13 +28,61 @@
 <skipped>
 </skipped>
 </testcase>
-<testcase name="TS-01 Dnevna prijava › TS-01-C: Back ohrani prejšnji odgovor" classname="ts01-dnevna-prijava.spec.ts">
-<properties>
-<property name="skip" value="Dnevna prijava je danes že oddana (kartica ni prikazana)">
-</property>
-</properties>
-<skipped>
-</skipped>
+<testcase name="TS-01 Dnevna prijava › TS-01-C: Back ohrani prejšnji odgovor" classname="ts01-dnevna-prijava.spec.ts" time="17.892">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artifacts/ts01-dnevna-prijava-TS-01--53d13-ack-ohrani-prejšnji-odgovor-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|artifacts/ts01-dnevna-prijava-TS-01--53d13-ack-ohrani-prejšnji-odgovor-chromium/video.webm]]
+
+[[ATTACHMENT|artifacts/ts01-dnevna-prijava-TS-01--53d13-ack-ohrani-prejšnji-odgovor-chromium/error-context.md]]
+
+[[ATTACHMENT|artifacts/ts01-dnevna-prijava-TS-01--53d13-ack-ohrani-prejšnji-odgovor-chromium/trace.zip]]
+]]>
+</system-out>
+<failure message="expect(locator).toBeVisible() failed" type="expect.toBeVisible">
+<![CDATA[  [chromium] › ts01-dnevna-prijava.spec.ts:94:3 › TS-01 Dnevna prijava › TS-01-C: Back ohrani prejšnji odgovor 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('heading', { name: 'Daily Check-In' })
+    Expected: visible
+    Timeout: 15000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('heading', { name: 'Daily Check-In' }) with timeout 15000ms
+      - waiting for getByRole('heading', { name: 'Daily Check-In' })
+
+
+      24 |     test.skip(!visible, 'Dnevna prijava je danes že oddana (kartica ni prikazana)');
+      25 |     await card.click();
+    > 26 |     await expect(page.getByRole('heading', { name: 'Daily Check-In' })).toBeVisible();
+         |                                                                         ^
+      27 |   });
+      28 |
+      29 |   test('TS-01-A: uspešna oddaja vseh 10 vprašanj', async ({ page }) => {
+        at /Users/hanaliahorvat/mind-mend/web-template/e2e/ts01-dnevna-prijava.spec.ts:26:73
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../e2e-results/artifacts/ts01-dnevna-prijava-TS-01--53d13-ack-ohrani-prejšnji-odgovor-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../e2e-results/artifacts/ts01-dnevna-prijava-TS-01--53d13-ack-ohrani-prejšnji-odgovor-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../e2e-results/artifacts/ts01-dnevna-prijava-TS-01--53d13-ack-ohrani-prejšnji-odgovor-chromium/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../e2e-results/artifacts/ts01-dnevna-prijava-TS-01--53d13-ack-ohrani-prejšnji-odgovor-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace ../e2e-results/artifacts/ts01-dnevna-prijava-TS-01--53d13-ack-ohrani-prejšnji-odgovor-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
 </testcase>
 <testcase name="TS-01 Dnevna prijava › TS-01-D: zaprtje zaslona prekine prijavo" classname="ts01-dnevna-prijava.spec.ts">
 <properties>
@@ -39,26 +93,85 @@
 </skipped>
 </testcase>
 </testsuite>
-<testsuite name="ts02-terapevt-doda-vsebino.spec.ts" timestamp="2026-11-17T17:40:52.732Z" hostname="chromium" tests="3" failures="0" skipped="0" time="10.157" errors="0">
-<testcase name="TS-02 Terapevt doda vsebino s koraki › TS-02-A: objava vsebine z 3 koraki se pojavi na seznamu" classname="ts02-terapevt-doda-vsebino.spec.ts" time="4.037">
+<testsuite name="ts02-terapevt-doda-vsebino.spec.ts" timestamp="2026-12-15T11:34:44.164Z" hostname="chromium" tests="3" failures="0" skipped="0" time="10.306" errors="0">
+<testcase name="TS-02 Terapevt doda vsebino s koraki › TS-02-A: objava vsebine z 3 koraki se pojavi na seznamu" classname="ts02-terapevt-doda-vsebino.spec.ts" time="4.101">
 </testcase>
-<testcase name="TS-02 Terapevt doda vsebino s koraki › TS-02-B: brez naslova vsebine ni mogoče objaviti" classname="ts02-terapevt-doda-vsebino.spec.ts" time="2.593">
+<testcase name="TS-02 Terapevt doda vsebino s koraki › TS-02-B: brez naslova vsebine ni mogoče objaviti" classname="ts02-terapevt-doda-vsebino.spec.ts" time="3.101">
 </testcase>
-<testcase name="TS-02 Terapevt doda vsebino s koraki › TS-02-C: brez trajanja vsebine s koraki ni mogoče objaviti" classname="ts02-terapevt-doda-vsebino.spec.ts" time="3.527">
-</testcase>
-</testsuite>
-<testsuite name="ts03-uporabnik-vsebina.spec.ts" timestamp="2026-11-17T17:40:52.732Z" hostname="chromium" tests="4" failures="0" skipped="0" time="21.701" errors="0">
-<testcase name="TS-03 Uporabnik poišče in opravi vsebino › TS-03-A: koraki se prikažejo in sejo je mogoče zaključiti" classname="ts03-uporabnik-vsebina.spec.ts" time="5.73">
-</testcase>
-<testcase name="TS-03 Uporabnik poišče in opravi vsebino › TS-03-B: Previous se vrne na prejšnji korak" classname="ts03-uporabnik-vsebina.spec.ts" time="4.668">
-</testcase>
-<testcase name="TS-03 Uporabnik poišče in opravi vsebino › TS-03-C: všeček se vklopi in izklopi" classname="ts03-uporabnik-vsebina.spec.ts" time="4.767">
-</testcase>
-<testcase name="TS-03 Uporabnik poišče in opravi vsebino › TS-03-D: vsebino je mogoče shraniti" classname="ts03-uporabnik-vsebina.spec.ts" time="6.536">
+<testcase name="TS-02 Terapevt doda vsebino s koraki › TS-02-C: brez trajanja vsebine s koraki ni mogoče objaviti" classname="ts02-terapevt-doda-vsebino.spec.ts" time="3.104">
 </testcase>
 </testsuite>
-<testsuite name="ts99-ciscenje.spec.ts" timestamp="2026-11-17T17:40:52.732Z" hostname="chromium" tests="1" failures="0" skipped="0" time="4.027" errors="0">
-<testcase name="čiščenje: izbriše E2E vsebino" classname="ts99-ciscenje.spec.ts" time="4.027">
+<testsuite name="ts03-uporabnik-vsebina.spec.ts" timestamp="2026-12-15T11:34:44.164Z" hostname="chromium" tests="4" failures="0" skipped="0" time="21.407" errors="0">
+<testcase name="TS-03 Uporabnik poišče in opravi vsebino › TS-03-A: koraki se prikažejo in sejo je mogoče zaključiti" classname="ts03-uporabnik-vsebina.spec.ts" time="6.189">
+</testcase>
+<testcase name="TS-03 Uporabnik poišče in opravi vsebino › TS-03-B: Previous se vrne na prejšnji korak" classname="ts03-uporabnik-vsebina.spec.ts" time="4.079">
+</testcase>
+<testcase name="TS-03 Uporabnik poišče in opravi vsebino › TS-03-C: všeček se vklopi in izklopi" classname="ts03-uporabnik-vsebina.spec.ts" time="4.702">
+</testcase>
+<testcase name="TS-03 Uporabnik poišče in opravi vsebino › TS-03-D: vsebino je mogoče shraniti" classname="ts03-uporabnik-vsebina.spec.ts" time="6.437">
+</testcase>
+</testsuite>
+<testsuite name="ts99-ciscenje.spec.ts" timestamp="2026-12-15T11:34:44.164Z" hostname="chromium" tests="1" failures="0" skipped="0" time="93.988" errors="1">
+<testcase name="čiščenje: izbriše E2E vsebino" classname="ts99-ciscenje.spec.ts" time="93.988">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artifacts/ts99-ciscenje-čiščenje-izbriše-E2E-vsebino-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|artifacts/ts99-ciscenje-čiščenje-izbriše-E2E-vsebino-chromium/video.webm]]
+
+[[ATTACHMENT|artifacts/ts99-ciscenje-čiščenje-izbriše-E2E-vsebino-chromium/error-context.md]]
+
+[[ATTACHMENT|artifacts/ts99-ciscenje-čiščenje-izbriše-E2E-vsebino-chromium/trace.zip]]
+]]>
+</system-out>
+<error message="Test timeout of 90000ms exceeded." type="Error">
+<![CDATA[  [chromium] › ts99-ciscenje.spec.ts:5:1 › čiščenje: izbriše E2E vsebino ───────────────────────────
+
+    Test timeout of 90000ms exceeded.
+
+    Error: locator.click: Test timeout of 90000ms exceeded.
+    Call log:
+      - waiting for locator('div.relative.bg-card').filter({ hasText: 'E2E avtomatski test vsebine' }).first().getByRole('button', { name: 'Delete' })
+        - locator resolved to <button tabindex="0" class="flex-1 px-3 py-1.5 rounded-xl border-2 border-red-400 text-red-400 text-xs flex items-center justify-center gap-1">…</button>
+      - attempting click action
+        - waiting for element to be visible, enabled and stable
+        - element is not stable
+      - retrying click action
+        - waiting for element to be visible, enabled and stable
+      - element was detached from the DOM, retrying
+
+
+       at helpers.ts:61
+
+      59 |     const card = page.locator('div.relative.bg-card', { hasText: E2E_CONTENT_TITLE }).first();
+      60 |     if (!(await card.isVisible().catch(() => false))) break;
+    > 61 |     await card.getByRole('button', { name: 'Delete' }).click();
+         |                                                        ^
+      62 |     await expect(page.getByText('Loading content...')).toBeHidden({ timeout: 30_000 });
+      63 |   }
+      64 | }
+        at deleteE2eContent (/Users/hanaliahorvat/mind-mend/web-template/e2e/helpers.ts:61:56)
+        at /Users/hanaliahorvat/mind-mend/web-template/e2e/ts99-ciscenje.spec.ts:8:3
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../e2e-results/artifacts/ts99-ciscenje-čiščenje-izbriše-E2E-vsebino-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../e2e-results/artifacts/ts99-ciscenje-čiščenje-izbriše-E2E-vsebino-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../e2e-results/artifacts/ts99-ciscenje-čiščenje-izbriše-E2E-vsebino-chromium/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../e2e-results/artifacts/ts99-ciscenje-čiščenje-izbriše-E2E-vsebino-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace ../e2e-results/artifacts/ts99-ciscenje-čiščenje-izbriše-E2E-vsebino-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
 </testcase>
 </testsuite>
 </testsuites>

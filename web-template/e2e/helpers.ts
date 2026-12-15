@@ -30,7 +30,7 @@ export async function login(page: Page, role: Role) {
   const { email, password } = accounts[role];
   await openApp(page);
   await page.getByPlaceholder('Email').fill(email!);
-  await page.getByPlaceholder('Password').fill(password!);
+  await page.getByPlaceholder('Password', { exact: true }).fill(password!);
   await page.getByRole('button', { name: 'Log in', exact: true }).click();
   // Po uspešni prijavi prijavni zaslon izgine.
   await expect(page.getByRole('heading', { name: 'Log in' })).toBeHidden({ timeout: 30_000 });

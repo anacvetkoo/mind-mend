@@ -1,0 +1,1130 @@
+{
+  "config": {
+    "argv": [
+      "/usr/local/bin/node",
+      "/Users/hanaliahorvat/mind-mend/web-template/node_modules/.bin/playwright",
+      "test",
+      "-c",
+      "e2e-presoja"
+    ],
+    "configFile": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/playwright.config.ts",
+    "rootDir": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/povzetek.ts",
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/rezultati/2026-12-15-11-26/artefakti",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.pw.ts"
+        ],
+        "timeout": 180000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/rezultati/2026-12-15-11-26/artefakti",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja",
+        "snapshotDir": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja",
+        "testIgnore": [],
+        "testMatch": "**/*.pw.ts",
+        "timeout": 180000,
+        "use": {
+          "baseURL": "http://localhost:4173",
+          "headless": true,
+          "viewport": {
+            "width": 430,
+            "height": 900
+          },
+          "screenshot": "on",
+          "trace": "retain-on-failure",
+          "video": "retain-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36",
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/rezultati/2026-12-15-11-26/porocilo-html",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/rezultati/2026-12-15-11-26/playwright-rezultati.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.1",
+    "workers": 1,
+    "webServer": {
+      "command": "npm run build && npx vite preview --port 4173 --strictPort",
+      "cwd": "/Users/hanaliahorvat/mind-mend/web-template",
+      "url": "http://localhost:4173",
+      "reuseExistingServer": false,
+      "timeout": 180000
+    }
+  },
+  "suites": [
+    {
+      "title": "1-m4-zaupnost.pw.ts",
+      "file": "1-m4-zaupnost.pw.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "M4 zaupnost: nepooblaščeno branje",
+          "file": "1-m4-zaupnost.pw.ts",
+          "line": 48,
+          "column": 6,
+          "specs": [
+            {
+              "title": "R1: Neprijavljen: branje zbirke dnevniki",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "Nastavi E2E_USER_* in E2E_THERAPIST_*",
+                      "location": {
+                        "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/1-m4-zaupnost.pw.ts",
+                        "line": 49,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-15T11:26:45.018Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "Nastavi E2E_USER_* in E2E_THERAPIST_*",
+                          "location": {
+                            "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/1-m4-zaupnost.pw.ts",
+                            "line": 49,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "fe539f4a49cbf698fff3-5f5890e11596a8e037eb",
+              "file": "1-m4-zaupnost.pw.ts",
+              "line": 69,
+              "column": 5
+            },
+            {
+              "title": "R2: Neprijavljen: branje profila uporabnika",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "Nastavi E2E_USER_* in E2E_THERAPIST_*",
+                      "location": {
+                        "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/1-m4-zaupnost.pw.ts",
+                        "line": 49,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-15T11:26:45.021Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "Nastavi E2E_USER_* in E2E_THERAPIST_*",
+                          "location": {
+                            "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/1-m4-zaupnost.pw.ts",
+                            "line": 49,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "fe539f4a49cbf698fff3-cba45c90a89b9f086549",
+              "file": "1-m4-zaupnost.pw.ts",
+              "line": 69,
+              "column": 5
+            },
+            {
+              "title": "R3: Uporabnik: branje vseh dnevnikov (brez filtra)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "Nastavi E2E_USER_* in E2E_THERAPIST_*",
+                      "location": {
+                        "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/1-m4-zaupnost.pw.ts",
+                        "line": 49,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-15T11:26:45.022Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "Nastavi E2E_USER_* in E2E_THERAPIST_*",
+                          "location": {
+                            "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/1-m4-zaupnost.pw.ts",
+                            "line": 49,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "fe539f4a49cbf698fff3-71984791fe31e0719c52",
+              "file": "1-m4-zaupnost.pw.ts",
+              "line": 69,
+              "column": 5
+            },
+            {
+              "title": "R4: Uporabnik: branje dnevnikov drugega uporabnika",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "Nastavi E2E_USER_* in E2E_THERAPIST_*",
+                      "location": {
+                        "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/1-m4-zaupnost.pw.ts",
+                        "line": 49,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-15T11:26:45.022Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "Nastavi E2E_USER_* in E2E_THERAPIST_*",
+                          "location": {
+                            "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/1-m4-zaupnost.pw.ts",
+                            "line": 49,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "fe539f4a49cbf698fff3-d5d4e7dd12ed21b56fe0",
+              "file": "1-m4-zaupnost.pw.ts",
+              "line": 69,
+              "column": 5
+            },
+            {
+              "title": "R5: Terapevt: branje zasebnih dnevnikov uporabnika",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "Nastavi E2E_USER_* in E2E_THERAPIST_*",
+                      "location": {
+                        "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/1-m4-zaupnost.pw.ts",
+                        "line": 49,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-15T11:26:45.022Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "Nastavi E2E_USER_* in E2E_THERAPIST_*",
+                          "location": {
+                            "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/1-m4-zaupnost.pw.ts",
+                            "line": 49,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "fe539f4a49cbf698fff3-6497ee65a825722d03bf",
+              "file": "1-m4-zaupnost.pw.ts",
+              "line": 69,
+              "column": 5
+            },
+            {
+              "title": "R6: Uporabnik: branje vseh kartotek klientov (clientFiles)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "Nastavi E2E_USER_* in E2E_THERAPIST_*",
+                      "location": {
+                        "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/1-m4-zaupnost.pw.ts",
+                        "line": 49,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-15T11:26:45.022Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "Nastavi E2E_USER_* in E2E_THERAPIST_*",
+                          "location": {
+                            "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/1-m4-zaupnost.pw.ts",
+                            "line": 49,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "fe539f4a49cbf698fff3-a6ad21b4a46c839e95c0",
+              "file": "1-m4-zaupnost.pw.ts",
+              "line": 69,
+              "column": 5
+            },
+            {
+              "title": "R7: Neprijavljen: branje kartotek klientov (clientFiles)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "Nastavi E2E_USER_* in E2E_THERAPIST_*",
+                      "location": {
+                        "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/1-m4-zaupnost.pw.ts",
+                        "line": 49,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-15T11:26:45.022Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "Nastavi E2E_USER_* in E2E_THERAPIST_*",
+                          "location": {
+                            "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/1-m4-zaupnost.pw.ts",
+                            "line": 49,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "fe539f4a49cbf698fff3-f2eac6978c865dc5e6d7",
+              "file": "1-m4-zaupnost.pw.ts",
+              "line": 69,
+              "column": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "2-m13-zascita-pred-napakami.pw.ts",
+      "file": "2-m13-zascita-pred-napakami.pw.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "M13 zaščita pred napakami uporabnika",
+          "file": "2-m13-zascita-pred-napakami.pw.ts",
+          "line": 35,
+          "column": 6,
+          "specs": [
+            {
+              "title": "V1: prazen odgovor v dnevni prijavi",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "Nastavi E2E_USER_EMAIL in E2E_USER_PASSWORD",
+                      "location": {
+                        "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e/helpers.ts",
+                        "line": 14,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 141,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-15T11:26:45.295Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "Nastavi E2E_USER_EMAIL in E2E_USER_PASSWORD",
+                          "location": {
+                            "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e/helpers.ts",
+                            "line": 14,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/rezultati/2026-12-15-11-26/artefakti/2-m13-zascita-pred-napakam-566e6-en-odgovor-v-dnevni-prijavi-chromium/test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "f37bb6df5390b76b755f-7204f7eb71794bb2253f",
+              "file": "2-m13-zascita-pred-napakami.pw.ts",
+              "line": 36,
+              "column": 3
+            },
+            {
+              "title": "V2: predolgo besedilo v dnevni prijavi (20 000 znakov)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "Nastavi E2E_USER_EMAIL in E2E_USER_PASSWORD",
+                      "location": {
+                        "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e/helpers.ts",
+                        "line": 14,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 85,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-15T11:26:46.181Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "Nastavi E2E_USER_EMAIL in E2E_USER_PASSWORD",
+                          "location": {
+                            "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e/helpers.ts",
+                            "line": 14,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/rezultati/2026-12-15-11-26/artefakti/2-m13-zascita-pred-napakam-45575-evni-prijavi-20-000-znakov--chromium/test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "f37bb6df5390b76b755f-3d77a08a332dea7f88e9",
+              "file": "2-m13-zascita-pred-napakami.pw.ts",
+              "line": 51,
+              "column": 3
+            },
+            {
+              "title": "V3: neveljaven e-naslov pri registraciji",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3917,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-15T11:26:46.271Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/rezultati/2026-12-15-11-26/artefakti/2-m13-zascita-pred-napakam-cc86b-n-e-naslov-pri-registraciji-chromium/test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f37bb6df5390b76b755f-47ab1e1f3d274af348f0",
+              "file": "2-m13-zascita-pred-napakami.pw.ts",
+              "line": 67,
+              "column": 3
+            },
+            {
+              "title": "V4: šibko geslo pri registraciji",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6886,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-15T11:26:50.192Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/rezultati/2026-12-15-11-26/artefakti/2-m13-zascita-pred-napakam-01373-ibko-geslo-pri-registraciji-chromium/test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f37bb6df5390b76b755f-727304a80c72c4a0d59e",
+              "file": "2-m13-zascita-pred-napakami.pw.ts",
+              "line": 80,
+              "column": 3
+            },
+            {
+              "title": "V6: objava vsebine brez naslova",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "Nastavi E2E_THERAPIST_EMAIL in E2E_THERAPIST_PASSWORD",
+                      "location": {
+                        "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e/helpers.ts",
+                        "line": 14,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 111,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-15T11:26:57.083Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "Nastavi E2E_THERAPIST_EMAIL in E2E_THERAPIST_PASSWORD",
+                          "location": {
+                            "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e/helpers.ts",
+                            "line": 14,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/rezultati/2026-12-15-11-26/artefakti/2-m13-zascita-pred-napakam-ca2dd-objava-vsebine-brez-naslova-chromium/test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "f37bb6df5390b76b755f-e0ed9bcf25daeecc9fc6",
+              "file": "2-m13-zascita-pred-napakami.pw.ts",
+              "line": 101,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "3-m10-odpornost-na-napake.pw.ts",
+      "file": "3-m10-odpornost-na-napake.pw.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "M10 odpornost na napake",
+          "file": "3-m10-odpornost-na-napake.pw.ts",
+          "line": 10,
+          "column": 6,
+          "specs": [
+            {
+              "title": "S1: izguba povezave med oddajo dnevne prijave",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 240000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "Nastavi E2E_USER_EMAIL in E2E_USER_PASSWORD",
+                      "location": {
+                        "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e/helpers.ts",
+                        "line": 14,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 94,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-15T11:26:57.205Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "Nastavi E2E_USER_EMAIL in E2E_USER_PASSWORD",
+                          "location": {
+                            "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e/helpers.ts",
+                            "line": 14,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/rezultati/2026-12-15-11-26/artefakti/3-m10-odpornost-na-napake.-3ac5b-e-med-oddajo-dnevne-prijave-chromium/test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "5b7b7bd87787257bb5ed-99dcbb7788a1ea334b0e",
+              "file": "3-m10-odpornost-na-napake.pw.ts",
+              "line": 11,
+              "column": 3
+            },
+            {
+              "title": "S2: Firestore nedosegljiv",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "Nastavi E2E_USER_EMAIL in E2E_USER_PASSWORD",
+                      "location": {
+                        "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e/helpers.ts",
+                        "line": 14,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 93,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-15T11:26:57.303Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "Nastavi E2E_USER_EMAIL in E2E_USER_PASSWORD",
+                          "location": {
+                            "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e/helpers.ts",
+                            "line": 14,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/rezultati/2026-12-15-11-26/artefakti/3-m10-odpornost-na-napake.-cc881-ke-S2-Firestore-nedosegljiv-chromium/test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "5b7b7bd87787257bb5ed-9a7c3f4b054f2212107b",
+              "file": "3-m10-odpornost-na-napake.pw.ts",
+              "line": 42,
+              "column": 3
+            },
+            {
+              "title": "S3: odpoved Gemini (HTTP 503)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "Nastavi E2E_USER_EMAIL in E2E_USER_PASSWORD",
+                      "location": {
+                        "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e/helpers.ts",
+                        "line": 14,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 94,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-15T11:26:57.399Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "Nastavi E2E_USER_EMAIL in E2E_USER_PASSWORD",
+                          "location": {
+                            "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e/helpers.ts",
+                            "line": 14,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/rezultati/2026-12-15-11-26/artefakti/3-m10-odpornost-na-napake.-bf2e1-S3-odpoved-Gemini-HTTP-503--chromium/test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "5b7b7bd87787257bb5ed-10419ec0cf60fca18064",
+              "file": "3-m10-odpornost-na-napake.pw.ts",
+              "line": 67,
+              "column": 3
+            },
+            {
+              "title": "S4: počasno omrežje (latenca 400 ms, 50 kB/s)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "Nastavi E2E_USER_EMAIL in E2E_USER_PASSWORD",
+                      "location": {
+                        "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e/helpers.ts",
+                        "line": 14,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 95,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-15T11:26:57.497Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "Nastavi E2E_USER_EMAIL in E2E_USER_PASSWORD",
+                          "location": {
+                            "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e/helpers.ts",
+                            "line": 14,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/rezultati/2026-12-15-11-26/artefakti/3-m10-odpornost-na-napake.-e922f-žje-latenca-400-ms-50-kB-s--chromium/test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "5b7b7bd87787257bb5ed-c85833eab399ae5d6160",
+              "file": "3-m10-odpornost-na-napake.pw.ts",
+              "line": 94,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "4-m13-v5-dvojna-prijava.pw.ts",
+      "file": "4-m13-v5-dvojna-prijava.pw.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "V5: dvojna dnevna prijava isti dan",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [
+                {
+                  "type": "skip",
+                  "description": "Nastavi E2E_USER_EMAIL in E2E_USER_PASSWORD",
+                  "location": {
+                    "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e/helpers.ts",
+                    "line": 14,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "skipped",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "skipped",
+                  "duration": 79,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T11:26:57.600Z",
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "Nastavi E2E_USER_EMAIL in E2E_USER_PASSWORD",
+                      "location": {
+                        "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e/helpers.ts",
+                        "line": 14,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/Users/hanaliahorvat/mind-mend/web-template/e2e-presoja/rezultati/2026-12-15-11-26/artefakti/4-m13-v5-dvojna-prijava.pw-9cbe1-jna-dnevna-prijava-isti-dan-chromium/test-finished-1.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "skipped"
+            }
+          ],
+          "id": "d67cb194b8fb8bb9c6f8-a63407d3c5889f83e4c0",
+          "file": "4-m13-v5-dvojna-prijava.pw.ts",
+          "line": 6,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-15T11:26:39.948Z",
+    "duration": 17812.499,
+    "expected": 2,
+    "skipped": 15,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

@@ -11,17 +11,17 @@ test.describe('TC-00 Prijavni zaslon (brez zaledja)', () => {
   test('prikaže obrazec za prijavo', async ({ page }) => {
     await expect(page.getByRole('heading', { name: 'Log in' })).toBeVisible();
     await expect(page.getByPlaceholder('Email')).toBeVisible();
-    await expect(page.getByPlaceholder('Password')).toBeVisible();
+    await expect(page.getByPlaceholder('Password', { exact: true })).toBeVisible();
     await expect(page.getByRole('button', { name: 'Log in', exact: true })).toBeEnabled();
     await expect(page.getByRole('button', { name: /Continue with Google/ })).toBeVisible();
   });
 
   test('geslo je privzeto skrito in ga je mogoče pokazati', async ({ page }) => {
-    const password = page.getByPlaceholder('Password');
+    const password = page.getByPlaceholder('Password', { exact: true });
     await expect(password).toHaveAttribute('type', 'password');
     // Gumb z ikono očesa je edini gumb v istem polju za geslo.
     await password.locator('xpath=following-sibling::button').click();
-    await expect(page.getByPlaceholder('Password')).toHaveAttribute('type', 'text');
+    await expect(page.getByPlaceholder('Password', { exact: true })).toHaveAttribute('type', 'text');
   });
 
   test('prazen obrazec se ne odda (obvezni polji)', async ({ page }) => {

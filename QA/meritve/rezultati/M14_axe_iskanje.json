@@ -1,0 +1,1516 @@
+[
+  {
+    "id": "button-name",
+    "impact": "critical",
+    "tags": [
+      "cat.name-role-value",
+      "wcag2a",
+      "wcag412",
+      "section508",
+      "section508.22.a",
+      "TTv5",
+      "TT6.a",
+      "EN-301-549",
+      "EN-9.4.1.2",
+      "ACT",
+      "RGAAv4",
+      "RGAA-11.9.1"
+    ],
+    "description": "Ensure buttons have discernible text",
+    "help": "Buttons must have discernible text",
+    "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=playwright",
+    "nodes": [
+      {
+        "any": [
+          {
+            "id": "button-has-visible-text",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element does not have inner text that is visible to screen readers"
+          },
+          {
+            "id": "aria-label",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "aria-label attribute does not exist or is empty"
+          },
+          {
+            "id": "aria-labelledby",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty"
+          },
+          {
+            "id": "non-empty-title",
+            "data": {
+              "messageKey": "noAttr"
+            },
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element has no title attribute"
+          },
+          {
+            "id": "implicit-label",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element does not have an implicit (wrapped) <label>"
+          },
+          {
+            "id": "explicit-label",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element does not have an explicit <label>"
+          },
+          {
+            "id": "presentational-role",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "critical",
+        "html": "<button class=\"flex-shrink-0 p-1\" tabindex=\"0\">",
+        "target": [
+          ".shadow-md.hover\\:shadow-xl.cursor-pointer:nth-child(1) > .gap-4.flex > .flex-1.min-w-0 > .items-start.mb-1.justify-between > .gap-1.items-center.flex > .p-1.flex-shrink-0"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+      },
+      {
+        "any": [
+          {
+            "id": "button-has-visible-text",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element does not have inner text that is visible to screen readers"
+          },
+          {
+            "id": "aria-label",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "aria-label attribute does not exist or is empty"
+          },
+          {
+            "id": "aria-labelledby",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty"
+          },
+          {
+            "id": "non-empty-title",
+            "data": {
+              "messageKey": "noAttr"
+            },
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element has no title attribute"
+          },
+          {
+            "id": "implicit-label",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element does not have an implicit (wrapped) <label>"
+          },
+          {
+            "id": "explicit-label",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element does not have an explicit <label>"
+          },
+          {
+            "id": "presentational-role",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "critical",
+        "html": "<button class=\"flex-shrink-0 p-1\" tabindex=\"0\">",
+        "target": [
+          ".shadow-md.hover\\:shadow-xl.cursor-pointer:nth-child(2) > .gap-4.flex > .flex-1.min-w-0 > .items-start.mb-1.justify-between > .gap-1.items-center.flex > .p-1.flex-shrink-0"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+      },
+      {
+        "any": [
+          {
+            "id": "button-has-visible-text",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element does not have inner text that is visible to screen readers"
+          },
+          {
+            "id": "aria-label",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "aria-label attribute does not exist or is empty"
+          },
+          {
+            "id": "aria-labelledby",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty"
+          },
+          {
+            "id": "non-empty-title",
+            "data": {
+              "messageKey": "noAttr"
+            },
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element has no title attribute"
+          },
+          {
+            "id": "implicit-label",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element does not have an implicit (wrapped) <label>"
+          },
+          {
+            "id": "explicit-label",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element does not have an explicit <label>"
+          },
+          {
+            "id": "presentational-role",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "critical",
+        "html": "<button class=\"flex-shrink-0 p-1\" tabindex=\"0\">",
+        "target": [
+          ".shadow-md.hover\\:shadow-xl.cursor-pointer:nth-child(3) > .gap-4.flex > .flex-1.min-w-0 > .items-start.mb-1.justify-between > .gap-1.items-center.flex > .p-1.flex-shrink-0"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+      },
+      {
+        "any": [
+          {
+            "id": "button-has-visible-text",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element does not have inner text that is visible to screen readers"
+          },
+          {
+            "id": "aria-label",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "aria-label attribute does not exist or is empty"
+          },
+          {
+            "id": "aria-labelledby",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty"
+          },
+          {
+            "id": "non-empty-title",
+            "data": {
+              "messageKey": "noAttr"
+            },
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element has no title attribute"
+          },
+          {
+            "id": "implicit-label",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element does not have an implicit (wrapped) <label>"
+          },
+          {
+            "id": "explicit-label",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element does not have an explicit <label>"
+          },
+          {
+            "id": "presentational-role",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "critical",
+        "html": "<button class=\"flex-shrink-0 p-1\" tabindex=\"0\">",
+        "target": [
+          ".shadow-md.hover\\:shadow-xl.cursor-pointer:nth-child(4) > .gap-4.flex > .flex-1.min-w-0 > .items-start.mb-1.justify-between > .gap-1.items-center.flex > .p-1.flex-shrink-0"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+      },
+      {
+        "any": [
+          {
+            "id": "button-has-visible-text",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element does not have inner text that is visible to screen readers"
+          },
+          {
+            "id": "aria-label",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "aria-label attribute does not exist or is empty"
+          },
+          {
+            "id": "aria-labelledby",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty"
+          },
+          {
+            "id": "non-empty-title",
+            "data": {
+              "messageKey": "noAttr"
+            },
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element has no title attribute"
+          },
+          {
+            "id": "implicit-label",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element does not have an implicit (wrapped) <label>"
+          },
+          {
+            "id": "explicit-label",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element does not have an explicit <label>"
+          },
+          {
+            "id": "presentational-role",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "critical",
+        "html": "<button class=\"flex-shrink-0 p-1\" tabindex=\"0\">",
+        "target": [
+          ".shadow-md.hover\\:shadow-xl.cursor-pointer:nth-child(5) > .gap-4.flex > .flex-1.min-w-0 > .items-start.mb-1.justify-between > .gap-1.items-center.flex > .p-1.flex-shrink-0"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+      },
+      {
+        "any": [
+          {
+            "id": "button-has-visible-text",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element does not have inner text that is visible to screen readers"
+          },
+          {
+            "id": "aria-label",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "aria-label attribute does not exist or is empty"
+          },
+          {
+            "id": "aria-labelledby",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty"
+          },
+          {
+            "id": "non-empty-title",
+            "data": {
+              "messageKey": "noAttr"
+            },
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element has no title attribute"
+          },
+          {
+            "id": "implicit-label",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element does not have an implicit (wrapped) <label>"
+          },
+          {
+            "id": "explicit-label",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element does not have an explicit <label>"
+          },
+          {
+            "id": "presentational-role",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "critical",
+        "html": "<button disabled=\"\" class=\"w-11 h-11 rounded-full bg-card border-2 border-[var(--border)] flex items-center justify-center disabled:opacity-40\">",
+        "target": [
+          ".w-11.h-11.disabled\\:opacity-40:nth-child(1)"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+      },
+      {
+        "any": [
+          {
+            "id": "button-has-visible-text",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element does not have inner text that is visible to screen readers"
+          },
+          {
+            "id": "aria-label",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "aria-label attribute does not exist or is empty"
+          },
+          {
+            "id": "aria-labelledby",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty"
+          },
+          {
+            "id": "non-empty-title",
+            "data": {
+              "messageKey": "noAttr"
+            },
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element has no title attribute"
+          },
+          {
+            "id": "implicit-label",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element does not have an implicit (wrapped) <label>"
+          },
+          {
+            "id": "explicit-label",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element does not have an explicit <label>"
+          },
+          {
+            "id": "presentational-role",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "critical",
+        "html": "<button class=\"w-11 h-11 rounded-full bg-card border-2 border-[var(--border)] flex items-center justify-center disabled:opacity-40\">",
+        "target": [
+          ".w-11.h-11.disabled\\:opacity-40:nth-child(3)"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+      }
+    ]
+  },
+  {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+      "cat.color",
+      "wcag2aa",
+      "wcag143",
+      "TTv5",
+      "TT13.c",
+      "EN-301-549",
+      "EN-9.1.4.3",
+      "ACT",
+      "RGAAv4",
+      "RGAA-3.2.1"
+    ],
+    "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+    "nodes": [
+      {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#8b8496",
+              "bgColor": "#fffbf5",
+              "contrastRatio": 3.48,
+              "fontSize": "12.0pt (16px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "relatedNodes": [
+              {
+                "html": "<div class=\"min-h-screen bg-background pb-24\">",
+                "target": [
+                  ".min-h-screen"
+                ]
+              }
+            ],
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 3.48 (foreground color: #8b8496, background color: #fffbf5, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "serious",
+        "html": "<p class=\"text-muted-foreground\">Explore therapist-created exercises for your wellness journey.</p>",
+        "target": [
+          ".mb-6:nth-child(1) > p"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.48 (foreground color: #8b8496, background color: #fffbf5, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#b8a4d9",
+              "bgColor": "#f6f3fe",
+              "contrastRatio": 2.05,
+              "fontSize": "9.0pt (12px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "relatedNodes": [
+              {
+                "html": "<span class=\"inline-block px-2 py-0.5 rounded-full bg-[var(--soft-purple)]/20 text-[var(--lavender)] text-xs\">1 min</span>",
+                "target": [
+                  ".flex-wrap > .bg-\\[var\\(--soft-purple\\)\\]\\/20.px-2.py-0\\.5"
+                ]
+              },
+              {
+                "html": "<div class=\"bg-card rounded-2xl p-4 shadow-md hover:shadow-xl transition-all cursor-pointer relative\" tabindex=\"0\">",
+                "target": [
+                  ".space-y-3 > .shadow-md.hover\\:shadow-xl.cursor-pointer"
+                ]
+              }
+            ],
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 2.05 (foreground color: #b8a4d9, background color: #f6f3fe, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "serious",
+        "html": "<span class=\"inline-block px-2 py-0.5 rounded-full bg-[var(--soft-purple)]/20 text-[var(--lavender)] text-xs\">1 min</span>",
+        "target": [
+          ".flex-wrap > .bg-\\[var\\(--soft-purple\\)\\]\\/20.px-2.py-0\\.5"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.05 (foreground color: #b8a4d9, background color: #f6f3fe, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#ff2056",
+              "bgColor": "#ffe9ee",
+              "contrastRatio": 3.24,
+              "fontSize": "7.5pt (10px)",
+              "fontWeight": "bold",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "relatedNodes": [
+              {
+                "html": "<span class=\"text-[10px] uppercase font-bold tracking-wider px-2 py-0.5 rounded-full bg-rose-500/10 text-rose-500 border-none\">Easy</span>",
+                "target": [
+                  ".text-\\[10px\\]"
+                ]
+              },
+              {
+                "html": "<div class=\"bg-card rounded-2xl p-4 shadow-md hover:shadow-xl transition-all cursor-pointer relative\" tabindex=\"0\">",
+                "target": [
+                  ".space-y-3 > .shadow-md.hover\\:shadow-xl.cursor-pointer"
+                ]
+              }
+            ],
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 3.24 (foreground color: #ff2056, background color: #ffe9ee, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "serious",
+        "html": "<span class=\"text-[10px] uppercase font-bold tracking-wider px-2 py-0.5 rounded-full bg-rose-500/10 text-rose-500 border-none\">Easy</span>",
+        "target": [
+          ".text-\\[10px\\]"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.24 (foreground color: #ff2056, background color: #ffe9ee, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#8b8496",
+              "bgColor": "#ffffff",
+              "contrastRatio": 3.59,
+              "fontSize": "9.0pt (12px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "relatedNodes": [
+              {
+                "html": "<div class=\"bg-card rounded-2xl p-4 shadow-md hover:shadow-xl transition-all cursor-pointer relative\" tabindex=\"0\">",
+                "target": [
+                  ".space-y-3 > .shadow-md.hover\\:shadow-xl.cursor-pointer"
+                ]
+              }
+            ],
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 3.59 (foreground color: #8b8496, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "serious",
+        "html": "<p class=\"text-xs text-muted-foreground line-clamp-1\">",
+        "target": [
+          ".space-y-3 > .shadow-md.hover\\:shadow-xl.cursor-pointer > .gap-4.flex > .flex-1.min-w-0 > p"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.59 (foreground color: #8b8496, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#b8a4d9",
+              "bgColor": "#fffbf5",
+              "contrastRatio": 2.17,
+              "fontSize": "10.5pt (14px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "relatedNodes": [
+              {
+                "html": "<div class=\"min-h-screen bg-background pb-24\">",
+                "target": [
+                  ".min-h-screen"
+                ]
+              }
+            ],
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 2.17 (foreground color: #b8a4d9, background color: #fffbf5, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "serious",
+        "html": "<button class=\"text-sm text-[var(--lavender)]\">See all</button>",
+        "target": [
+          ".text-sm.text-\\[var\\(--lavender\\)\\]"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.17 (foreground color: #b8a4d9, background color: #fffbf5, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#8b8496",
+              "bgColor": "#ffffff",
+              "contrastRatio": 3.59,
+              "fontSize": "10.5pt (14px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "relatedNodes": [
+              {
+                "html": "<div class=\"rounded-2xl bg-card p-4 shadow-sm\"><p class=\"text-sm text-muted-foreground\">No content has been published today yet.</p></div>",
+                "target": [
+                  ".shadow-sm.p-4.rounded-2xl"
+                ]
+              }
+            ],
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 3.59 (foreground color: #8b8496, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "serious",
+        "html": "<p class=\"text-sm text-muted-foreground\">No content has been published today yet.</p>",
+        "target": [
+          ".shadow-sm.p-4.rounded-2xl > .text-sm"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.59 (foreground color: #8b8496, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#b8a4d9",
+              "bgColor": "#f6f3fe",
+              "contrastRatio": 2.05,
+              "fontSize": "9.0pt (12px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "relatedNodes": [
+              {
+                "html": "<span class=\"inline-block px-2 py-0.5 rounded-full bg-[var(--soft-purple)]/20 text-[var(--lavender)] text-xs\">Breathing Technique</span>",
+                "target": [
+                  ".shadow-md.hover\\:shadow-xl.cursor-pointer:nth-child(1) > .gap-4.flex > .flex-1.min-w-0 > .items-start.mb-1.justify-between > .bg-\\[var\\(--soft-purple\\)\\]\\/20.px-2.py-0\\.5"
+                ]
+              },
+              {
+                "html": "<div class=\"bg-card rounded-2xl p-4 shadow-md hover:shadow-xl transition-all cursor-pointer relative\" tabindex=\"0\" style=\"opacity: 1; transform: none;\">",
+                "target": [
+                  ".space-y-4 > .shadow-md.hover\\:shadow-xl.cursor-pointer:nth-child(1)"
+                ]
+              }
+            ],
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 2.05 (foreground color: #b8a4d9, background color: #f6f3fe, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "serious",
+        "html": "<span class=\"inline-block px-2 py-0.5 rounded-full bg-[var(--soft-purple)]/20 text-[var(--lavender)] text-xs\">Breathing Technique</span>",
+        "target": [
+          ".shadow-md.hover\\:shadow-xl.cursor-pointer:nth-child(1) > .gap-4.flex > .flex-1.min-w-0 > .items-start.mb-1.justify-between > .bg-\\[var\\(--soft-purple\\)\\]\\/20.px-2.py-0\\.5"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.05 (foreground color: #b8a4d9, background color: #f6f3fe, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#8b8496",
+              "bgColor": "#ffffff",
+              "contrastRatio": 3.59,
+              "fontSize": "9.0pt (12px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "relatedNodes": [
+              {
+                "html": "<div class=\"bg-card rounded-2xl p-4 shadow-md hover:shadow-xl transition-all cursor-pointer relative\" tabindex=\"0\" style=\"opacity: 1; transform: none;\">",
+                "target": [
+                  ".space-y-4 > .shadow-md.hover\\:shadow-xl.cursor-pointer:nth-child(1)"
+                ]
+              }
+            ],
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 3.59 (foreground color: #8b8496, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "serious",
+        "html": "<p class=\"text-xs text-muted-foreground mb-2 line-clamp-2\">Vsebina, ustvarjena z avtomatskim testom.</p>",
+        "target": [
+          ".shadow-md.hover\\:shadow-xl.cursor-pointer:nth-child(1) > .gap-4.flex > .flex-1.min-w-0 > .line-clamp-2"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.59 (foreground color: #8b8496, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#8b8496",
+              "bgColor": "#ffffff",
+              "contrastRatio": 3.59,
+              "fontSize": "9.0pt (12px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "relatedNodes": [
+              {
+                "html": "<div class=\"bg-card rounded-2xl p-4 shadow-md hover:shadow-xl transition-all cursor-pointer relative\" tabindex=\"0\" style=\"opacity: 1; transform: none;\">",
+                "target": [
+                  ".space-y-4 > .shadow-md.hover\\:shadow-xl.cursor-pointer:nth-child(1)"
+                ]
+              }
+            ],
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 3.59 (foreground color: #8b8496, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "serious",
+        "html": "<span class=\"text-xs text-muted-foreground line-clamp-1\">Dr. Amara Diallo, PsyD</span>",
+        "target": [
+          ".shadow-md.hover\\:shadow-xl.cursor-pointer:nth-child(1) > .gap-4.flex > .flex-1.min-w-0 > .mb-2.gap-2.items-center > .line-clamp-1"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.59 (foreground color: #8b8496, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#b8a4d9",
+              "bgColor": "#f6f3fe",
+              "contrastRatio": 2.05,
+              "fontSize": "9.0pt (12px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "relatedNodes": [
+              {
+                "html": "<span class=\"inline-block px-2 py-0.5 rounded-full bg-[var(--soft-purple)]/20 text-[var(--lavender)] text-xs\">Relaxation Exercise</span>",
+                "target": [
+                  ".shadow-md.hover\\:shadow-xl.cursor-pointer:nth-child(2) > .gap-4.flex > .flex-1.min-w-0 > .items-start.mb-1.justify-between > .bg-\\[var\\(--soft-purple\\)\\]\\/20.px-2.py-0\\.5"
+                ]
+              },
+              {
+                "html": "<div class=\"bg-card rounded-2xl p-4 shadow-md hover:shadow-xl transition-all cursor-pointer relative\" tabindex=\"0\" style=\"opacity: 1; transform: none;\">",
+                "target": [
+                  ".shadow-md.hover\\:shadow-xl.cursor-pointer:nth-child(2)"
+                ]
+              }
+            ],
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 2.05 (foreground color: #b8a4d9, background color: #f6f3fe, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "serious",
+        "html": "<span class=\"inline-block px-2 py-0.5 rounded-full bg-[var(--soft-purple)]/20 text-[var(--lavender)] text-xs\">Relaxation Exercise</span>",
+        "target": [
+          ".shadow-md.hover\\:shadow-xl.cursor-pointer:nth-child(2) > .gap-4.flex > .flex-1.min-w-0 > .items-start.mb-1.justify-between > .bg-\\[var\\(--soft-purple\\)\\]\\/20.px-2.py-0\\.5"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.05 (foreground color: #b8a4d9, background color: #f6f3fe, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#8b8496",
+              "bgColor": "#ffffff",
+              "contrastRatio": 3.59,
+              "fontSize": "9.0pt (12px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "relatedNodes": [
+              {
+                "html": "<div class=\"bg-card rounded-2xl p-4 shadow-md hover:shadow-xl transition-all cursor-pointer relative\" tabindex=\"0\" style=\"opacity: 1; transform: none;\">",
+                "target": [
+                  ".shadow-md.hover\\:shadow-xl.cursor-pointer:nth-child(2)"
+                ]
+              }
+            ],
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 3.59 (foreground color: #8b8496, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "serious",
+        "html": "<p class=\"text-xs text-muted-foreground mb-2 line-clamp-2\">test</p>",
+        "target": [
+          ".shadow-md.hover\\:shadow-xl.cursor-pointer:nth-child(2) > .gap-4.flex > .flex-1.min-w-0 > .line-clamp-2"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.59 (foreground color: #8b8496, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#8b8496",
+              "bgColor": "#ffffff",
+              "contrastRatio": 3.59,
+              "fontSize": "9.0pt (12px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "relatedNodes": [
+              {
+                "html": "<div class=\"bg-card rounded-2xl p-4 shadow-md hover:shadow-xl transition-all cursor-pointer relative\" tabindex=\"0\" style=\"opacity: 1; transform: none;\">",
+                "target": [
+                  ".shadow-md.hover\\:shadow-xl.cursor-pointer:nth-child(2)"
+                ]
+              }
+            ],
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 3.59 (foreground color: #8b8496, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "serious",
+        "html": "<span class=\"text-xs text-muted-foreground line-clamp-1\">Dr. Amara Diallo, PsyD</span>",
+        "target": [
+          ".shadow-md.hover\\:shadow-xl.cursor-pointer:nth-child(2) > .gap-4.flex > .flex-1.min-w-0 > .mb-2.gap-2.items-center > .line-clamp-1"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.59 (foreground color: #8b8496, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#b8a4d9",
+              "bgColor": "#f6f3fe",
+              "contrastRatio": 2.05,
+              "fontSize": "9.0pt (12px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "relatedNodes": [
+              {
+                "html": "<span class=\"inline-block px-2 py-0.5 rounded-full bg-[var(--soft-purple)]/20 text-[var(--lavender)] text-xs\">Breathing Technique</span>",
+                "target": [
+                  ".shadow-md.hover\\:shadow-xl.cursor-pointer:nth-child(3) > .gap-4.flex > .flex-1.min-w-0 > .items-start.mb-1.justify-between > .bg-\\[var\\(--soft-purple\\)\\]\\/20.px-2.py-0\\.5"
+                ]
+              },
+              {
+                "html": "<div class=\"bg-card rounded-2xl p-4 shadow-md hover:shadow-xl transition-all cursor-pointer relative\" tabindex=\"0\" style=\"opacity: 1; transform: none;\">",
+                "target": [
+                  ".shadow-md.hover\\:shadow-xl.cursor-pointer:nth-child(3)"
+                ]
+              }
+            ],
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 2.05 (foreground color: #b8a4d9, background color: #f6f3fe, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "serious",
+        "html": "<span class=\"inline-block px-2 py-0.5 rounded-full bg-[var(--soft-purple)]/20 text-[var(--lavender)] text-xs\">Breathing Technique</span>",
+        "target": [
+          ".shadow-md.hover\\:shadow-xl.cursor-pointer:nth-child(3) > .gap-4.flex > .flex-1.min-w-0 > .items-start.mb-1.justify-between > .bg-\\[var\\(--soft-purple\\)\\]\\/20.px-2.py-0\\.5"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.05 (foreground color: #b8a4d9, background color: #f6f3fe, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#8b8496",
+              "bgColor": "#ffffff",
+              "contrastRatio": 3.59,
+              "fontSize": "9.0pt (12px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "relatedNodes": [
+              {
+                "html": "<div class=\"bg-card rounded-2xl p-4 shadow-md hover:shadow-xl transition-all cursor-pointer relative\" tabindex=\"0\" style=\"opacity: 1; transform: none;\">",
+                "target": [
+                  ".shadow-md.hover\\:shadow-xl.cursor-pointer:nth-child(3)"
+                ]
+              }
+            ],
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 3.59 (foreground color: #8b8496, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "serious",
+        "html": "<p class=\"text-xs text-muted-foreground mb-2 line-clamp-2\">test</p>",
+        "target": [
+          ".shadow-md.hover\\:shadow-xl.cursor-pointer:nth-child(3) > .gap-4.flex > .flex-1.min-w-0 > .line-clamp-2"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.59 (foreground color: #8b8496, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#8b8496",
+              "bgColor": "#ffffff",
+              "contrastRatio": 3.59,
+              "fontSize": "9.0pt (12px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "relatedNodes": [
+              {
+                "html": "<div class=\"bg-card rounded-2xl p-4 shadow-md hover:shadow-xl transition-all cursor-pointer relative\" tabindex=\"0\" style=\"opacity: 1; transform: none;\">",
+                "target": [
+                  ".shadow-md.hover\\:shadow-xl.cursor-pointer:nth-child(3)"
+                ]
+              }
+            ],
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 3.59 (foreground color: #8b8496, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "serious",
+        "html": "<span class=\"text-xs text-muted-foreground line-clamp-1\">Dr. Amara Diallo, PsyD</span>",
+        "target": [
+          ".shadow-md.hover\\:shadow-xl.cursor-pointer:nth-child(3) > .gap-4.flex > .flex-1.min-w-0 > .mb-2.gap-2.items-center > .line-clamp-1"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.59 (foreground color: #8b8496, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#b8a4d9",
+              "bgColor": "#f6f3fe",
+              "contrastRatio": 2.05,
+              "fontSize": "9.0pt (12px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "relatedNodes": [
+              {
+                "html": "<span class=\"inline-block px-2 py-0.5 rounded-full bg-[var(--soft-purple)]/20 text-[var(--lavender)] text-xs\">Breathing Technique</span>",
+                "target": [
+                  ".shadow-md.hover\\:shadow-xl.cursor-pointer:nth-child(4) > .gap-4.flex > .flex-1.min-w-0 > .items-start.mb-1.justify-between > .bg-\\[var\\(--soft-purple\\)\\]\\/20.px-2.py-0\\.5"
+                ]
+              },
+              {
+                "html": "<div class=\"bg-card rounded-2xl p-4 shadow-md hover:shadow-xl transition-all cursor-pointer relative\" tabindex=\"0\" style=\"opacity: 1; transform: none;\">",
+                "target": [
+                  ".shadow-md.hover\\:shadow-xl.cursor-pointer:nth-child(4)"
+                ]
+              }
+            ],
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 2.05 (foreground color: #b8a4d9, background color: #f6f3fe, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "serious",
+        "html": "<span class=\"inline-block px-2 py-0.5 rounded-full bg-[var(--soft-purple)]/20 text-[var(--lavender)] text-xs\">Breathing Technique</span>",
+        "target": [
+          ".shadow-md.hover\\:shadow-xl.cursor-pointer:nth-child(4) > .gap-4.flex > .flex-1.min-w-0 > .items-start.mb-1.justify-between > .bg-\\[var\\(--soft-purple\\)\\]\\/20.px-2.py-0\\.5"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.05 (foreground color: #b8a4d9, background color: #f6f3fe, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#8b8496",
+              "bgColor": "#ffffff",
+              "contrastRatio": 3.59,
+              "fontSize": "9.0pt (12px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "relatedNodes": [
+              {
+                "html": "<div class=\"bg-card rounded-2xl p-4 shadow-md hover:shadow-xl transition-all cursor-pointer relative\" tabindex=\"0\" style=\"opacity: 1; transform: none;\">",
+                "target": [
+                  ".shadow-md.hover\\:shadow-xl.cursor-pointer:nth-child(4)"
+                ]
+              }
+            ],
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 3.59 (foreground color: #8b8496, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "serious",
+        "html": "<p class=\"text-xs text-muted-foreground mb-2 line-clamp-2\">",
+        "target": [
+          ".shadow-md.hover\\:shadow-xl.cursor-pointer:nth-child(4) > .gap-4.flex > .flex-1.min-w-0 > .line-clamp-2"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.59 (foreground color: #8b8496, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#8b8496",
+              "bgColor": "#ffffff",
+              "contrastRatio": 3.59,
+              "fontSize": "9.0pt (12px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "relatedNodes": [
+              {
+                "html": "<div class=\"bg-card rounded-2xl p-4 shadow-md hover:shadow-xl transition-all cursor-pointer relative\" tabindex=\"0\" style=\"opacity: 1; transform: none;\">",
+                "target": [
+                  ".shadow-md.hover\\:shadow-xl.cursor-pointer:nth-child(4)"
+                ]
+              }
+            ],
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 3.59 (foreground color: #8b8496, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "serious",
+        "html": "<span class=\"text-xs text-muted-foreground line-clamp-1\">Dr. Amara Diallo, PsyD</span>",
+        "target": [
+          ".shadow-md.hover\\:shadow-xl.cursor-pointer:nth-child(4) > .gap-4.flex > .flex-1.min-w-0 > .mb-2.gap-2.items-center > .line-clamp-1"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.59 (foreground color: #8b8496, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#b8a4d9",
+              "bgColor": "#f6f3fe",
+              "contrastRatio": 2.05,
+              "fontSize": "9.0pt (12px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "relatedNodes": [
+              {
+                "html": "<span class=\"inline-block px-2 py-0.5 rounded-full bg-[var(--soft-purple)]/20 text-[var(--lavender)] text-xs\">Relaxation Exercise</span>",
+                "target": [
+                  ".shadow-md.hover\\:shadow-xl.cursor-pointer:nth-child(5) > .gap-4.flex > .flex-1.min-w-0 > .items-start.mb-1.justify-between > .bg-\\[var\\(--soft-purple\\)\\]\\/20.px-2.py-0\\.5"
+                ]
+              },
+              {
+                "html": "<div class=\"bg-card rounded-2xl p-4 shadow-md hover:shadow-xl transition-all cursor-pointer relative\" tabindex=\"0\" style=\"opacity: 1; transform: none;\">",
+                "target": [
+                  ".shadow-md.hover\\:shadow-xl.cursor-pointer:nth-child(5)"
+                ]
+              }
+            ],
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 2.05 (foreground color: #b8a4d9, background color: #f6f3fe, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "serious",
+        "html": "<span class=\"inline-block px-2 py-0.5 rounded-full bg-[var(--soft-purple)]/20 text-[var(--lavender)] text-xs\">Relaxation Exercise</span>",
+        "target": [
+          ".shadow-md.hover\\:shadow-xl.cursor-pointer:nth-child(5) > .gap-4.flex > .flex-1.min-w-0 > .items-start.mb-1.justify-between > .bg-\\[var\\(--soft-purple\\)\\]\\/20.px-2.py-0\\.5"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.05 (foreground color: #b8a4d9, background color: #f6f3fe, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#8b8496",
+              "bgColor": "#ffffff",
+              "contrastRatio": 3.59,
+              "fontSize": "9.0pt (12px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "relatedNodes": [
+              {
+                "html": "<div class=\"bg-card rounded-2xl p-4 shadow-md hover:shadow-xl transition-all cursor-pointer relative\" tabindex=\"0\" style=\"opacity: 1; transform: none;\">",
+                "target": [
+                  ".shadow-md.hover\\:shadow-xl.cursor-pointer:nth-child(5)"
+                ]
+              }
+            ],
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 3.59 (foreground color: #8b8496, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "serious",
+        "html": "<p class=\"text-xs text-muted-foreground mb-2 line-clamp-2\">",
+        "target": [
+          ".shadow-md.hover\\:shadow-xl.cursor-pointer:nth-child(5) > .gap-4.flex > .flex-1.min-w-0 > .line-clamp-2"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.59 (foreground color: #8b8496, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#8b8496",
+              "bgColor": "#ffffff",
+              "contrastRatio": 3.59,
+              "fontSize": "9.0pt (12px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "relatedNodes": [
+              {
+                "html": "<div class=\"bg-card rounded-2xl p-4 shadow-md hover:shadow-xl transition-all cursor-pointer relative\" tabindex=\"0\" style=\"opacity: 1; transform: none;\">",
+                "target": [
+                  ".shadow-md.hover\\:shadow-xl.cursor-pointer:nth-child(5)"
+                ]
+              }
+            ],
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 3.59 (foreground color: #8b8496, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "serious",
+        "html": "<span class=\"text-xs text-muted-foreground line-clamp-1\">Dr. Amara Diallo, PsyD</span>",
+        "target": [
+          ".shadow-md.hover\\:shadow-xl.cursor-pointer:nth-child(5) > .gap-4.flex > .flex-1.min-w-0 > .mb-2.gap-2.items-center > .line-clamp-1"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.59 (foreground color: #8b8496, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#8b8496",
+              "bgColor": "#fffbf5",
+              "contrastRatio": 3.48,
+              "fontSize": "10.5pt (14px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "relatedNodes": [
+              {
+                "html": "<div class=\"min-h-screen bg-background pb-24\">",
+                "target": [
+                  ".min-h-screen"
+                ]
+              }
+            ],
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 3.48 (foreground color: #8b8496, background color: #fffbf5, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "serious",
+        "html": "<p class=\"text-sm text-muted-foreground\">Page 1 of 5</p>",
+        "target": [
+          ".mb-6.justify-between.items-center > .text-sm"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.48 (foreground color: #8b8496, background color: #fffbf5, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#8b8496",
+              "bgColor": "#fffffe",
+              "contrastRatio": 3.59,
+              "fontSize": "9.0pt (12px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "relatedNodes": [
+              {
+                "html": "<div class=\"fixed bottom-0 left-0 right-0 bg-card/90 backdrop-blur-xl border-t border-[var(--border)] px-4 py-2 safe-area-pb z-50\">",
+                "target": [
+                  ".fixed"
+                ]
+              },
+              {
+                "html": "<div class=\"min-h-screen bg-background pb-24\">",
+                "target": [
+                  ".min-h-screen"
+                ]
+              }
+            ],
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 3.59 (foreground color: #8b8496, background color: #fffffe, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "serious",
+        "html": "<span class=\"text-xs transition-colors text-[var(--muted-foreground)]\">Home</span>",
+        "target": [
+          "button[data-tutorial=\"home-tab\"] > .text-\\[var\\(--muted-foreground\\)\\].transition-colors:nth-child(2)"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.59 (foreground color: #8b8496, background color: #fffffe, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#8b8496",
+              "bgColor": "#fffffe",
+              "contrastRatio": 3.59,
+              "fontSize": "9.0pt (12px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "relatedNodes": [
+              {
+                "html": "<div class=\"fixed bottom-0 left-0 right-0 bg-card/90 backdrop-blur-xl border-t border-[var(--border)] px-4 py-2 safe-area-pb z-50\">",
+                "target": [
+                  ".fixed"
+                ]
+              },
+              {
+                "html": "<div class=\"min-h-screen bg-background pb-24\">",
+                "target": [
+                  ".min-h-screen"
+                ]
+              }
+            ],
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 3.59 (foreground color: #8b8496, background color: #fffffe, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "serious",
+        "html": "<span class=\"text-xs transition-colors text-[var(--muted-foreground)]\">Journal</span>",
+        "target": [
+          ".flex-col.py-2.gap-1:nth-child(2) > .text-\\[var\\(--muted-foreground\\)\\].transition-colors:nth-child(2)"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.59 (foreground color: #8b8496, background color: #fffffe, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#b8a4d9",
+              "bgColor": "#fffffe",
+              "contrastRatio": 2.24,
+              "fontSize": "9.0pt (12px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "relatedNodes": [
+              {
+                "html": "<div class=\"fixed bottom-0 left-0 right-0 bg-card/90 backdrop-blur-xl border-t border-[var(--border)] px-4 py-2 safe-area-pb z-50\">",
+                "target": [
+                  ".fixed"
+                ]
+              },
+              {
+                "html": "<div class=\"min-h-screen bg-background pb-24\">",
+                "target": [
+                  ".min-h-screen"
+                ]
+              }
+            ],
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 2.24 (foreground color: #b8a4d9, background color: #fffffe, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "serious",
+        "html": "<span class=\"text-xs transition-colors text-[var(--lavender)]\">Explore</span>",
+        "target": [
+          ".transition-colors.text-\\[var\\(--lavender\\)\\]:nth-child(2)"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.24 (foreground color: #b8a4d9, background color: #fffffe, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#8b8496",
+              "bgColor": "#fffffe",
+              "contrastRatio": 3.59,
+              "fontSize": "9.0pt (12px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "relatedNodes": [
+              {
+                "html": "<div class=\"fixed bottom-0 left-0 right-0 bg-card/90 backdrop-blur-xl border-t border-[var(--border)] px-4 py-2 safe-area-pb z-50\">",
+                "target": [
+                  ".fixed"
+                ]
+              },
+              {
+                "html": "<div class=\"min-h-screen bg-background pb-24\">",
+                "target": [
+                  ".min-h-screen"
+                ]
+              }
+            ],
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 3.59 (foreground color: #8b8496, background color: #fffffe, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "serious",
+        "html": "<span class=\"text-xs transition-colors text-[var(--muted-foreground)]\">Profile</span>",
+        "target": [
+          "button[data-tutorial=\"profile-tab\"] > .text-\\[var\\(--muted-foreground\\)\\].transition-colors:nth-child(2)"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.59 (foreground color: #8b8496, background color: #fffffe, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      }
+    ]
+  },
+  {
+    "id": "select-name",
+    "impact": "critical",
+    "tags": [
+      "cat.forms",
+      "wcag2a",
+      "wcag412",
+      "section508",
+      "section508.22.n",
+      "TTv5",
+      "TT5.c",
+      "EN-301-549",
+      "EN-9.4.1.2",
+      "ACT",
+      "RGAAv4",
+      "RGAA-11.1.1"
+    ],
+    "description": "Ensure select element has an accessible name",
+    "help": "Select element must have an accessible name",
+    "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/select-name?application=playwright",
+    "nodes": [
+      {
+        "any": [
+          {
+            "id": "implicit-label",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element does not have an implicit (wrapped) <label>"
+          },
+          {
+            "id": "explicit-label",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element does not have an explicit <label>"
+          },
+          {
+            "id": "aria-label",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "aria-label attribute does not exist or is empty"
+          },
+          {
+            "id": "aria-labelledby",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty"
+          },
+          {
+            "id": "non-empty-title",
+            "data": {
+              "messageKey": "noAttr"
+            },
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element has no title attribute"
+          },
+          {
+            "id": "presentational-role",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "critical",
+        "html": "<select class=\"px-3 py-2 rounded-xl bg-card border-2 border-[var(--border)] text-sm text-foreground outline-none\"><option value=\"newest\">Newest</option><option value=\"likes\">Most liked</option><option value=\"views\">Most viewed</option></select>",
+        "target": [
+          "select"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+      }
+    ]
+  }
+]

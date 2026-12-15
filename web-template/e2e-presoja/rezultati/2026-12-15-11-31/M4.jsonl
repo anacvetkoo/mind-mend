@@ -1,0 +1,7 @@
+{"cas":"2026-12-15T11:31:44.012Z","scenarij":"R1 Neprijavljen: branje zbirke dnevniki","http":403,"izid":"zavrnjeno","vrnjenih_dokumentov":0,"izpolnjeno":true}
+{"cas":"2026-12-15T11:31:44.133Z","scenarij":"R2 Neprijavljen: branje profila uporabnika","http":403,"izid":"zavrnjeno","izpolnjeno":true}
+{"cas":"2026-12-15T11:31:44.300Z","scenarij":"R3 Uporabnik: branje vseh dnevnikov (brez filtra)","http":200,"izid":"DOVOLJENO","vrnjenih_dokumentov":5,"izpolnjeno":false}
+{"cas":"2026-12-15T11:31:45.356Z","scenarij":"R4 Uporabnik: branje dnevnikov drugega uporabnika","http":200,"izid":"DOVOLJENO","vrnjenih_dokumentov":0,"izpolnjeno":false}
+{"cas":"2026-12-15T11:31:46.267Z","scenarij":"R5 Terapevt: branje zasebnih dnevnikov uporabnika","http":200,"izid":"DOVOLJENO","vrnjenih_dokumentov":5,"izpolnjeno":false}
+{"cas":"2026-12-15T11:31:47.189Z","scenarij":"R6 Uporabnik: branje vseh kartotek klientov (clientFiles)","http":200,"izid":"DOVOLJENO","vrnjenih_dokumentov":5,"izpolnjeno":false}
+{"cas":"2026-12-15T11:31:48.069Z","scenarij":"R7 Neprijavljen: branje kartotek klientov (clientFiles)","http":403,"izid":"zavrnjeno","vrnjenih_dokumentov":0,"izpolnjeno":true}

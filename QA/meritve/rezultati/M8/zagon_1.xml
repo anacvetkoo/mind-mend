@@ -1,0 +1,95 @@
+<testsuites id="" name="" tests="13" failures="0" skipped="0" errors="1" time="134.98460400000002">
+<testsuite name="00-prijava-brez-zaledja.spec.ts" timestamp="2026-12-09T11:52:56.167Z" hostname="chromium" tests="5" failures="0" skipped="0" time="5.44" errors="0">
+<testcase name="TC-00 Prijavni zaslon (brez zaledja) › prikaže obrazec za prijavo" classname="00-prijava-brez-zaledja.spec.ts" time="1.465">
+</testcase>
+<testcase name="TC-00 Prijavni zaslon (brez zaledja) › geslo je privzeto skrito in ga je mogoče pokazati" classname="00-prijava-brez-zaledja.spec.ts" time="0.781">
+</testcase>
+<testcase name="TC-00 Prijavni zaslon (brez zaledja) › prazen obrazec se ne odda (obvezni polji)" classname="00-prijava-brez-zaledja.spec.ts" time="0.78">
+</testcase>
+<testcase name="TC-00 Prijavni zaslon (brez zaledja) › pozabljeno geslo: prazno polje pokaže napako" classname="00-prijava-brez-zaledja.spec.ts" time="1.651">
+</testcase>
+<testcase name="TC-00 Prijavni zaslon (brez zaledja) › povezava Sign up odpre izbiro vloge" classname="00-prijava-brez-zaledja.spec.ts" time="0.763">
+</testcase>
+</testsuite>
+<testsuite name="ts02-terapevt-doda-vsebino.spec.ts" timestamp="2026-12-09T11:52:56.167Z" hostname="chromium" tests="3" failures="0" skipped="0" time="10.03" errors="0">
+<testcase name="TS-02 Terapevt doda vsebino s koraki › TS-02-A: objava vsebine z 3 koraki se pojavi na seznamu" classname="ts02-terapevt-doda-vsebino.spec.ts" time="4.062">
+</testcase>
+<testcase name="TS-02 Terapevt doda vsebino s koraki › TS-02-B: brez naslova vsebine ni mogoče objaviti" classname="ts02-terapevt-doda-vsebino.spec.ts" time="2.97">
+</testcase>
+<testcase name="TS-02 Terapevt doda vsebino s koraki › TS-02-C: brez trajanja vsebine s koraki ni mogoče objaviti" classname="ts02-terapevt-doda-vsebino.spec.ts" time="2.998">
+</testcase>
+</testsuite>
+<testsuite name="ts03-uporabnik-vsebina.spec.ts" timestamp="2026-12-09T11:52:56.167Z" hostname="chromium" tests="4" failures="0" skipped="0" time="23.592" errors="0">
+<testcase name="TS-03 Uporabnik poišče in opravi vsebino › TS-03-A: koraki se prikažejo in sejo je mogoče zaključiti" classname="ts03-uporabnik-vsebina.spec.ts" time="7.61">
+</testcase>
+<testcase name="TS-03 Uporabnik poišče in opravi vsebino › TS-03-B: Previous se vrne na prejšnji korak" classname="ts03-uporabnik-vsebina.spec.ts" time="4.524">
+</testcase>
+<testcase name="TS-03 Uporabnik poišče in opravi vsebino › TS-03-C: všeček se vklopi in izklopi" classname="ts03-uporabnik-vsebina.spec.ts" time="4.005">
+</testcase>
+<testcase name="TS-03 Uporabnik poišče in opravi vsebino › TS-03-D: vsebino je mogoče shraniti" classname="ts03-uporabnik-vsebina.spec.ts" time="7.453">
+</testcase>
+</testsuite>
+<testsuite name="ts99-ciscenje.spec.ts" timestamp="2026-12-09T11:52:56.167Z" hostname="chromium" tests="1" failures="0" skipped="0" time="94.007" errors="1">
+<testcase name="čiščenje: izbriše E2E vsebino" classname="ts99-ciscenje.spec.ts" time="94.007">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artifacts/ts99-ciscenje-čiščenje-izbriše-E2E-vsebino-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|artifacts/ts99-ciscenje-čiščenje-izbriše-E2E-vsebino-chromium/video.webm]]
+
+[[ATTACHMENT|artifacts/ts99-ciscenje-čiščenje-izbriše-E2E-vsebino-chromium/error-context.md]]
+
+[[ATTACHMENT|artifacts/ts99-ciscenje-čiščenje-izbriše-E2E-vsebino-chromium/trace.zip]]
+]]>
+</system-out>
+<error message="Test timeout of 90000ms exceeded." type="Error">
+<![CDATA[  [chromium] › ts99-ciscenje.spec.ts:5:1 › čiščenje: izbriše E2E vsebino ───────────────────────────
+
+    Test timeout of 90000ms exceeded.
+
+    Error: locator.click: Test timeout of 90000ms exceeded.
+    Call log:
+      - waiting for locator('div.relative.bg-card').filter({ hasText: 'E2E avtomatski test vsebine' }).first().getByRole('button', { name: 'Delete' })
+        - locator resolved to <button tabindex="0" class="flex-1 px-3 py-1.5 rounded-xl border-2 border-red-400 text-red-400 text-xs flex items-center justify-center gap-1">…</button>
+      - attempting click action
+        - waiting for element to be visible, enabled and stable
+        - element is not stable
+      - retrying click action
+        - waiting for element to be visible, enabled and stable
+      - element was detached from the DOM, retrying
+
+
+       at helpers.ts:61
+
+      59 |     const card = page.locator('div.relative.bg-card', { hasText: E2E_CONTENT_TITLE }).first();
+      60 |     if (!(await card.isVisible().catch(() => false))) break;
+    > 61 |     await card.getByRole('button', { name: 'Delete' }).click();
+         |                                                        ^
+      62 |     await expect(page.getByText('Loading content...')).toBeHidden({ timeout: 30_000 });
+      63 |   }
+      64 | }
+        at deleteE2eContent (/Users/hanaliahorvat/mind-mend/web-template/e2e/helpers.ts:61:56)
+        at /Users/hanaliahorvat/mind-mend/web-template/e2e/ts99-ciscenje.spec.ts:8:3
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../e2e-results/artifacts/ts99-ciscenje-čiščenje-izbriše-E2E-vsebino-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../e2e-results/artifacts/ts99-ciscenje-čiščenje-izbriše-E2E-vsebino-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../e2e-results/artifacts/ts99-ciscenje-čiščenje-izbriše-E2E-vsebino-chromium/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../e2e-results/artifacts/ts99-ciscenje-čiščenje-izbriše-E2E-vsebino-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace ../e2e-results/artifacts/ts99-ciscenje-čiščenje-izbriše-E2E-vsebino-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+</testsuite>
+</testsuites>

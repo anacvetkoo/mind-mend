@@ -1,0 +1,36 @@
+<testsuites id="" name="" tests="13" failures="0" skipped="0" errors="0" time="43.51514099999999">
+<testsuite name="00-prijava-brez-zaledja.spec.ts" timestamp="2026-12-09T12:11:30.152Z" hostname="chromium" tests="5" failures="0" skipped="0" time="5.344" errors="0">
+<testcase name="TC-00 Prijavni zaslon (brez zaledja) › prikaže obrazec za prijavo" classname="00-prijava-brez-zaledja.spec.ts" time="1.385">
+</testcase>
+<testcase name="TC-00 Prijavni zaslon (brez zaledja) › geslo je privzeto skrito in ga je mogoče pokazati" classname="00-prijava-brez-zaledja.spec.ts" time="0.787">
+</testcase>
+<testcase name="TC-00 Prijavni zaslon (brez zaledja) › prazen obrazec se ne odda (obvezni polji)" classname="00-prijava-brez-zaledja.spec.ts" time="0.781">
+</testcase>
+<testcase name="TC-00 Prijavni zaslon (brez zaledja) › pozabljeno geslo: prazno polje pokaže napako" classname="00-prijava-brez-zaledja.spec.ts" time="1.646">
+</testcase>
+<testcase name="TC-00 Prijavni zaslon (brez zaledja) › povezava Sign up odpre izbiro vloge" classname="00-prijava-brez-zaledja.spec.ts" time="0.745">
+</testcase>
+</testsuite>
+<testsuite name="ts02-terapevt-doda-vsebino.spec.ts" timestamp="2026-12-09T12:11:30.152Z" hostname="chromium" tests="3" failures="0" skipped="0" time="10.032" errors="0">
+<testcase name="TS-02 Terapevt doda vsebino s koraki › TS-02-A: objava vsebine z 3 koraki se pojavi na seznamu" classname="ts02-terapevt-doda-vsebino.spec.ts" time="3.981">
+</testcase>
+<testcase name="TS-02 Terapevt doda vsebino s koraki › TS-02-B: brez naslova vsebine ni mogoče objaviti" classname="ts02-terapevt-doda-vsebino.spec.ts" time="3.003">
+</testcase>
+<testcase name="TS-02 Terapevt doda vsebino s koraki › TS-02-C: brez trajanja vsebine s koraki ni mogoče objaviti" classname="ts02-terapevt-doda-vsebino.spec.ts" time="3.048">
+</testcase>
+</testsuite>
+<testsuite name="ts03-uporabnik-vsebina.spec.ts" timestamp="2026-12-09T12:11:30.152Z" hostname="chromium" tests="4" failures="0" skipped="0" time="22.685" errors="0">
+<testcase name="TS-03 Uporabnik poišče in opravi vsebino › TS-03-A: koraki se prikažejo in sejo je mogoče zaključiti" classname="ts03-uporabnik-vsebina.spec.ts" time="6.128">
+</testcase>
+<testcase name="TS-03 Uporabnik poišče in opravi vsebino › TS-03-B: Previous se vrne na prejšnji korak" classname="ts03-uporabnik-vsebina.spec.ts" time="6.04">
+</testcase>
+<testcase name="TS-03 Uporabnik poišče in opravi vsebino › TS-03-C: všeček se vklopi in izklopi" classname="ts03-uporabnik-vsebina.spec.ts" time="4.121">
+</testcase>
+<testcase name="TS-03 Uporabnik poišče in opravi vsebino › TS-03-D: vsebino je mogoče shraniti" classname="ts03-uporabnik-vsebina.spec.ts" time="6.396">
+</testcase>
+</testsuite>
+<testsuite name="ts99-ciscenje.spec.ts" timestamp="2026-12-09T12:11:30.152Z" hostname="chromium" tests="1" failures="0" skipped="0" time="3.935" errors="0">
+<testcase name="čiščenje: izbriše E2E vsebino" classname="ts99-ciscenje.spec.ts" time="3.935">
+</testcase>
+</testsuite>
+</testsuites>

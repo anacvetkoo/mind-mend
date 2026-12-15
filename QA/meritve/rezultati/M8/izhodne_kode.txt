@@ -1,0 +1,10 @@
+zagon 1: izhodna koda 1
+zagon 2: izhodna koda 0
+zagon 3: izhodna koda 1
+zagon 4: izhodna koda 1
+zagon 5: izhodna koda 1
+zagon 6: izhodna koda 1
+zagon 7: izhodna koda 1
+zagon 8: izhodna koda 1
+zagon 9: izhodna koda 0
+zagon 10: izhodna koda 0

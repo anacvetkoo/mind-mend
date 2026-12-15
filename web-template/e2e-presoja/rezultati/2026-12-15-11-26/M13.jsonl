@@ -1,0 +1,2 @@
+{"cas":"2026-12-15T11:26:50.109Z","vnos":"V3 neveljaven e-naslov","zavrnjen":true,"sporocilo":"Please include an '@' in the email address. 'to-ni-email' is missing an '@'.","ob_polju":true,"vrsta":"sporočilo brskalnika (HTML5) ob polju","zaslon":"zasloni/M13_V3.png","izpolnjeno":true}
+{"cas":"2026-12-15T11:26:56.992Z","vnos":"V4 šibko geslo (123)","zavrnjen":true,"sporocilo":"Password must be at least 6 characters.","ob_polju":true,"vrsta":"besedilo v obrazcu","opomba":"","zaslon":"zasloni/M13_V4.png","izpolnjeno":true}

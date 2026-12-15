@@ -1,0 +1,4 @@
+{"cas":"2026-12-09T11:31:05.370Z","stran":"prijava","krsitve_serious_critical":3,"elementi_serious_critical":8,"pravila":["button-name (critical, 1 el.)","color-contrast (serious, 6 el.)","target-size (serious, 1 el.)"],"vse_krsitve":3,"zaslon":"zasloni/M14_prijava.png"}
+{"cas":"2026-12-09T11:31:07.910Z","stran":"dnevna_prijava","status":"NI IZMERJENO: prijava je danes že oddana"}
+{"cas":"2026-12-09T11:31:14.996Z","stran":"iskanje","krsitve_serious_critical":3,"elementi_serious_critical":34,"pravila":["button-name (critical, 7 el.)","color-contrast (serious, 26 el.)","select-name (critical, 1 el.)"],"vse_krsitve":3,"zaslon":"zasloni/M14_iskanje.png"}
+{"cas":"2026-12-09T11:31:18.595Z","stran":"objava_vsebine","krsitve_serious_critical":2,"elementi_serious_critical":14,"pravila":["button-name (critical, 8 el.)","color-contrast (serious, 6 el.)"],"vse_krsitve":2,"zaslon":"zasloni/M14_objava_vsebine.png"}

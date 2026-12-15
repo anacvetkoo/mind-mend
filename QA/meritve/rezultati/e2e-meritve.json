@@ -1,0 +1,330 @@
+{
+  "config": {
+    "argv": [
+      "/usr/local/bin/node",
+      "/Users/hanaliahorvat/mind-mend/web-template/node_modules/.bin/playwright",
+      "test",
+      "--config",
+      "playwright.meritve.config.ts",
+      "01-m14"
+    ],
+    "configFile": "/Users/hanaliahorvat/mind-mend/web-template/playwright.meritve.config.ts",
+    "rootDir": "/Users/hanaliahorvat/mind-mend/web-template/e2e-meritve",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/hanaliahorvat/mind-mend/web-template/e2e-results/meritve",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/Users/hanaliahorvat/mind-mend/web-template/e2e-meritve",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/hanaliahorvat/mind-mend/web-template/e2e-results/meritve",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "/Users/hanaliahorvat/mind-mend/web-template/e2e-meritve",
+        "snapshotDir": "/Users/hanaliahorvat/mind-mend/web-template/e2e-meritve",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 90000,
+        "use": {
+          "baseURL": "http://localhost:5173",
+          "headless": true,
+          "viewport": {
+            "width": 430,
+            "height": 900
+          },
+          "trace": "retain-on-failure",
+          "screenshot": "on",
+          "video": "retain-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36",
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "../QA/meritve/rezultati/e2e-meritve.json"
+        }
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "../QA/meritve/rezultati/e2e-meritve-report",
+          "open": "never"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.1",
+    "workers": 1,
+    "webServer": {
+      "command": "npm run dev -- --port 5173 --strictPort",
+      "url": "http://localhost:5173",
+      "reuseExistingServer": true,
+      "timeout": 120000
+    }
+  },
+  "suites": [
+    {
+      "title": "01-m14-dostopnost.spec.ts",
+      "file": "01-m14-dostopnost.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "M14 dostopnost (axe-core)",
+          "file": "01-m14-dostopnost.spec.ts",
+          "line": 26,
+          "column": 6,
+          "specs": [
+            {
+              "title": "stran: prijava",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2055,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-09T11:31:03.111Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/hanaliahorvat/mind-mend/web-template/e2e-results/meritve/01-m14-dostopnost-M14-dostopnost-axe-core-stran-prijava-chromium/test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "110a3f4ef4f42f8a8fb9-53bd1508bb8a8e5ef293",
+              "file": "01-m14-dostopnost.spec.ts",
+              "line": 27,
+              "column": 3
+            },
+            {
+              "title": "stran: dnevna prijava",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "prijava že oddana",
+                      "location": {
+                        "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e-meritve/01-m14-dostopnost.spec.ts",
+                        "line": 36,
+                        "column": 117
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 2548,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-09T11:31:05.461Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "prijava že oddana",
+                          "location": {
+                            "file": "/Users/hanaliahorvat/mind-mend/web-template/e2e-meritve/01-m14-dostopnost.spec.ts",
+                            "line": 36,
+                            "column": 117
+                          }
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/hanaliahorvat/mind-mend/web-template/e2e-results/meritve/01-m14-dostopnost-M14-dost-dda45-e-core-stran-dnevna-prijava-chromium/test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "110a3f4ef4f42f8a8fb9-924df0b82c3606b8091e",
+              "file": "01-m14-dostopnost.spec.ts",
+              "line": 32,
+              "column": 3
+            },
+            {
+              "title": "stran: iskanje (Explore)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7240,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-09T11:31:08.015Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/hanaliahorvat/mind-mend/web-template/e2e-results/meritve/01-m14-dostopnost-M14-dost-fb050-core-stran-iskanje-Explore--chromium/test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "110a3f4ef4f42f8a8fb9-32fd2a069cf50a8b3bb7",
+              "file": "01-m14-dostopnost.spec.ts",
+              "line": 41,
+              "column": 3
+            },
+            {
+              "title": "stran: objava vsebine (terapevt)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3430,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-09T11:31:15.259Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/hanaliahorvat/mind-mend/web-template/e2e-results/meritve/01-m14-dostopnost-M14-dost-50387-an-objava-vsebine-terapevt--chromium/test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "110a3f4ef4f42f8a8fb9-532ed2dd5ef65ba63895",
+              "file": "01-m14-dostopnost.spec.ts",
+              "line": 49,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-09T11:31:01.444Z",
+    "duration": 17308.713,
+    "expected": 3,
+    "skipped": 1,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

@@ -1,0 +1,72 @@
+
+Running 13 tests using 1 worker
+
+  ✓   1 [chromium] › e2e/00-prijava-brez-zaledja.spec.ts:11:3 › TC-00 Prijavni zaslon (brez zaledja) › prikaže obrazec za prijavo (2.2s)
+  ✓   2 [chromium] › e2e/00-prijava-brez-zaledja.spec.ts:19:3 › TC-00 Prijavni zaslon (brez zaledja) › geslo je privzeto skrito in ga je mogoče pokazati (773ms)
+  ✓   3 [chromium] › e2e/00-prijava-brez-zaledja.spec.ts:27:3 › TC-00 Prijavni zaslon (brez zaledja) › prazen obrazec se ne odda (obvezni polji) (798ms)
+  ✓   4 [chromium] › e2e/00-prijava-brez-zaledja.spec.ts:34:3 › TC-00 Prijavni zaslon (brez zaledja) › pozabljeno geslo: prazno polje pokaže napako (1.7s)
+  ✓   5 [chromium] › e2e/00-prijava-brez-zaledja.spec.ts:41:3 › TC-00 Prijavni zaslon (brez zaledja) › povezava Sign up odpre izbiro vloge (769ms)
+  ✓   6 [chromium] › e2e/ts02-terapevt-doda-vsebino.spec.ts:11:3 › TS-02 Terapevt doda vsebino s koraki › TS-02-A: objava vsebine z 3 koraki se pojavi na seznamu (4.1s)
+  ✓   7 [chromium] › e2e/ts02-terapevt-doda-vsebino.spec.ts:46:3 › TS-02 Terapevt doda vsebino s koraki › TS-02-B: brez naslova vsebine ni mogoče objaviti (3.0s)
+  ✓   8 [chromium] › e2e/ts02-terapevt-doda-vsebino.spec.ts:59:3 › TS-02 Terapevt doda vsebino s koraki › TS-02-C: brez trajanja vsebine s koraki ni mogoče objaviti (2.5s)
+  ✓   9 [chromium] › e2e/ts03-uporabnik-vsebina.spec.ts:26:3 › TS-03 Uporabnik poišče in opravi vsebino › TS-03-A: koraki se prikažejo in sejo je mogoče zaključiti (6.1s)
+  ✓  10 [chromium] › e2e/ts03-uporabnik-vsebina.spec.ts:36:3 › TS-03 Uporabnik poišče in opravi vsebino › TS-03-B: Previous se vrne na prejšnji korak (4.4s)
+  ✓  11 [chromium] › e2e/ts03-uporabnik-vsebina.spec.ts:43:3 › TS-03 Uporabnik poišče in opravi vsebino › TS-03-C: všeček se vklopi in izklopi (4.5s)
+  ✓  12 [chromium] › e2e/ts03-uporabnik-vsebina.spec.ts:51:4 › TS-03 Uporabnik poišče in opravi vsebino › TS-03-D: vsebino je mogoče shraniti (6.4s)
+  ✘  13 [chromium] › e2e/ts99-ciscenje.spec.ts:5:1 › čiščenje: izbriše E2E vsebino (1.6m)
+
+
+  1) [chromium] › e2e/ts99-ciscenje.spec.ts:5:1 › čiščenje: izbriše E2E vsebino ────────────────────
+
+    Test timeout of 90000ms exceeded.
+
+    Error: locator.click: Test timeout of 90000ms exceeded.
+    Call log:
+      - waiting for locator('div.relative.bg-card').filter({ hasText: 'E2E avtomatski test vsebine' }).first().getByRole('button', { name: 'Delete' })
+        - locator resolved to <button tabindex="0" class="flex-1 px-3 py-1.5 rounded-xl border-2 border-red-400 text-red-400 text-xs flex items-center justify-center gap-1">…</button>
+      - attempting click action
+        - waiting for element to be visible, enabled and stable
+        - element is not stable
+      - retrying click action
+        - waiting for element to be visible, enabled and stable
+      - element was detached from the DOM, retrying
+
+
+       at helpers.ts:61
+
+      59 |     const card = page.locator('div.relative.bg-card', { hasText: E2E_CONTENT_TITLE }).first();
+      60 |     if (!(await card.isVisible().catch(() => false))) break;
+    > 61 |     await card.getByRole('button', { name: 'Delete' }).click();
+         |                                                        ^
+      62 |     await expect(page.getByText('Loading content...')).toBeHidden({ timeout: 30_000 });
+      63 |   }
+      64 | }
+        at deleteE2eContent (/Users/hanaliahorvat/mind-mend/web-template/e2e/helpers.ts:61:56)
+        at /Users/hanaliahorvat/mind-mend/web-template/e2e/ts99-ciscenje.spec.ts:8:3
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    e2e-results/artifacts/ts99-ciscenje-čiščenje-izbriše-E2E-vsebino-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    e2e-results/artifacts/ts99-ciscenje-čiščenje-izbriše-E2E-vsebino-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: e2e-results/artifacts/ts99-ciscenje-čiščenje-izbriše-E2E-vsebino-chromium/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    e2e-results/artifacts/ts99-ciscenje-čiščenje-izbriše-E2E-vsebino-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace e2e-results/artifacts/ts99-ciscenje-čiščenje-izbriše-E2E-vsebino-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › e2e/ts99-ciscenje.spec.ts:5:1 › čiščenje: izbriše E2E vsebino ─────────────────────
+  12 passed (2.2m)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report e2e-report[39m
+[36m[39m
