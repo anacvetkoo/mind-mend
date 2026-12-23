@@ -17,6 +17,8 @@ jobs:
     steps:
     - name: Checkout repository
       uses: actions/checkout@v4
+      with:
+        fetch-depth: 0   # SONAR: celotna zgodovina za analizo
 
     - name: Set up Node.js
       uses: actions/setup-node@v4
@@ -36,7 +38,7 @@ jobs:
       run: npm ls @vitest/coverage-v8 > /dev/null 2>&1 || npm install --no-save --no-audit --no-fund @vitest/coverage-v8@4.1.7
 
     - name: Run Unit Tests with Coverage
-      run: npm run test:coverage
+      run: npm run test:coverage -- --coverage.reporter=lcov --coverage.reporter=text   # SONAR: lcov poročilo
       # neuspešen test ustavi cevovod
 
     - name: Upload coverage report
@@ -46,6 +48,12 @@ jobs:
         name: coverage-report
         path: web-template/coverage
         if-no-files-found: ignore
+
+    # SONAR: analiza kode
+    - name: SonarQube Cloud Scan
+      uses: SonarSource/sonarqube-scan-action@70bad232163b09d998ea0707ee80c0ec80798c16 # v8.5.1
+      env:
+        SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
 
     - name: Build Application
       env:
